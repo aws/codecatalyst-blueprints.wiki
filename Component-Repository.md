@@ -16,7 +16,7 @@ You can then add files or workflows to the created repository:
 import { SourceFile } from '@caws-blueprint-component/caws-source-repositories';
 import { Workflow } from '@caws-blueprint-component/caws-workflows';
 ...
-new SourceFile(repository, 'README.md', 'This is the contents of my readme');
+new SourceFile(repository, 'README.md', 'This is the content of my readme');
 new Workflow(this, repository, {/**...workflowDefinition...**/});
 ```
 
