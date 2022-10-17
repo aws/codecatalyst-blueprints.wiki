@@ -43,7 +43,7 @@ yarn blueprint:preview
 In the process of development authors should use components to help them build blueprints quickly. Consult the other wiki pages (e.g., [[Component Environment|https://github.com/aws/caws-blueprints/wiki/Component-Environment]], [[Component Workflow |https://github.com/aws/caws-blueprints/wiki/Component-Workflow]], [[Component Repository|https://github.com/aws/caws-blueprints/wiki/Component-Repository]]) for a full API spec,
 these components can be found in [[this codebase|https://github.com/aws/caws-blueprints/tree/main/packages/components]].
 
-### Example 1: Repository component creating a new repository in a generated project
+### Repository component creating a new repository in a generated project
 
 ```
 import { SourceRepository } from '@caws-blueprint-component/caws-source-repositories';
@@ -51,7 +51,7 @@ import { SourceRepository } from '@caws-blueprint-component/caws-source-reposito
 const repository = new SourceRepository(this, { title: 'myRepo' });
 ```
 
-### Example 2: Adding a file and a workflow to a repo
+### Adding a file and a workflow to a repo
 
 Workflows and source files live in a repository.
 
