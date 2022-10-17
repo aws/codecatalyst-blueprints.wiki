@@ -75,7 +75,7 @@ new Workflow(blueprint, repo, {... some object ...});
 
 ```
 
-## Connecting to an Environment
+## Connecting to an environment
 
 Many workflows need to run in an AWS account connection. Workflows deal with this by allowing actions to connect to environments, with account and role name specifications.
 
