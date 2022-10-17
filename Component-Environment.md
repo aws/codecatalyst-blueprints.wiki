@@ -1,4 +1,4 @@
-This can be [found here](https://github.com/aws/caws-blueprints/tree/main/packages/components/caws-environments).
+The environment component can be found [here](https://github.com/aws/caws-blueprints/tree/main/packages/components/caws-environments).
 
 ## Supported UI components
 
