@@ -60,7 +60,6 @@ The UI component will then prompt the user for various fields and as they fill i
         }
     }
 }
-
 ```
 
 ### Example 3: A more complicated mock interface
@@ -110,7 +109,7 @@ export interface Options extends ParentOptions {
 }
 ```
 
-And the full shape:
+### Example 4: A complete mock interface
 
 ```
 {
