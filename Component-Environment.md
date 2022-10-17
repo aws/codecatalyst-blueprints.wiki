@@ -35,7 +35,9 @@ The environment component requires a `name` and an `environmentType`. The minima
 }
 ```
 
-The UI component will then prompt the user for various fields and as they fill in those fields the blueprint will get a fully expanded shape. It is sometimes helpful to include the full 'mock' (see the below example) in the `defaults.json` for testing and development purposes.
+The UI component will then prompt the user for various fields and as they fill in those fields the blueprint will get a fully expanded shape. It is sometimes helpful to include the full 'mock' (see the below examples) in the `defaults.json` for testing and development purposes.
+
+### Example 2: A simple mock interface
 
 ```
 {
@@ -61,7 +63,7 @@ The UI component will then prompt the user for various fields and as they fill i
 
 ```
 
-This is another, more complicated example:
+### Example 3: A more complicated mock interface
 
 ```
 export interface Options extends ParentOptions {
