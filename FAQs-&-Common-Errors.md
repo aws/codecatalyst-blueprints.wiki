@@ -8,7 +8,7 @@ yarn projen && yarn
 [Projen](https://github.com/projen/projen) acts as the project model for each blueprint codebase. This allows us to push backwards compatible tooling updates by changing the way that the model renders configuration files. The `package.json` file is one of those files that is owned by the the projen model. More accurately, it is partially owned by the projen model. Projen will respect dependency versions included in `package.json`, but most other options need to originate from the model.
 
 
-## Using `yarn` and `npm`
+## Using yarn and npm
 
 Blueprints use yarn for their tooling. If you mix npm and yarn you'll run into tooling problems becuase the way that dependency trees are resolved is slightly different. For your sake, stick to yarn.
 
