@@ -24,7 +24,7 @@ generates a new project too! Except the wizard will overwrite some sections of t
 
 Blueprints can ask users for a variety of inputs and generate almost any code.aws resource. Blueprints can ask users for many different types of
 input, like aws account connections and can generate most code.aws resources such as environments, source code, issues, etc. They are fully capable of
-generating code in any language too. By combining these components, blueprints can - for example - set up a web application project that contains a
+generating code in any language too. By combining these components, blueprints can, for example, set up a web application project that contains a
 CDK stack and code.aws workflows that auto-deploy it into a customer aws account.
 
 ## Development Flow
