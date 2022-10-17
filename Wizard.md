@@ -29,7 +29,7 @@ export interface Options {
 }
 ```
 
-The display name each option of the `Options` interface will appear in [camelCase](https://en.wikipedia.org/wiki/Camel_case) format by default. Plain
+The display name of each option of the `Options` interface will appear in [camelCase](https://en.wikipedia.org/wiki/Camel_case) format by default. Plain
 text in the JSDOC style comment will be displayed as text above the option in the wizard.
 
 # Supported Tags
