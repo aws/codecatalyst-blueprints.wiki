@@ -7,3 +7,16 @@ import { SourceRepository } from '@caws-blueprint-component/caws-source-reposito
 ...
 const repository = new SourceRepository(this, { title: 'myRepo' });
 ```
+
+You can then add files or workflows to the created repository:
+### Adding a file and a workflow to a repo
+
+```
+import { SourceFile } from '@caws-blueprint-component/caws-source-repositories';
+import { Workflow } from '@caws-blueprint-component/caws-workflows';
+...
+new SourceFile(repository, 'README.md', 'This is the contents of my readme');
+new Workflow(this, repository, {/**...workflowDefinition...**/});
+```
+
+This code would generate a single repository `myRepo` with a source file `README.md` at the root as well as the code.aws workflow.
