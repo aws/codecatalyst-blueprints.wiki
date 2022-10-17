@@ -1,3 +1,5 @@
+The workflow component can be found [here](https://github.com/aws/caws-blueprints/tree/main/packages/components/caws-workflow).
+
 ## Workflow Component
 
 A workflow is used by code.aws projects to execute some actions based off triggers. The blueprints team exposes some helpful
