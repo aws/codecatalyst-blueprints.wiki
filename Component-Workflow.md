@@ -50,7 +50,6 @@ workflowBuilder.addBuildAction({
   // add an account connection to the workflow
   environment: convertToWorkflowEnvironment(myEnv),
 });
-
 ```
 
 ## Workflow projen Component
