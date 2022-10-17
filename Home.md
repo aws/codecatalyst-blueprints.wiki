@@ -17,8 +17,8 @@ yarn blueprint:synth
 ```
 
 Authors will see the blueprint execute itself by calling the main blueprint.ts class with whatever is in the `defaults.json`. It’ll generate a new project
-bundle under the synth/ folder. Whatever ends up here is the project that a blueprint generates. This is exactly what the wizard does when it
-generates a new project too! Except the wizard will overwrite some sections of the defaults.json with user input (if it's entered).
+bundle under the synth/ folder. Whatever ends up here is the project that a blueprint generates. This is exactly what the [[wizard|https://github.com/aws/caws-blueprints/wiki/Supported-Tags]] does when it
+generates a new project too! Except the [[wizard|https://github.com/aws/caws-blueprints/wiki/Supported-Tags]] will overwrite some sections of the defaults.json with user input (if it's entered).
 
 ## What can be generated with a Blueprint?
 
@@ -31,7 +31,7 @@ CDK stack and code.aws workflows that auto-deploy it into a customer aws account
 
 Typically blueprint authors have a specific type of project in mind they’d like their blueprint to generate. The typical development flow is
 progressively making updates to the `blueprint.ts` class, running `yarn blueprint:synth` to see the output under `synth/` and then doing that again as
-the output gets closer to they project they have in mind. Eventually, authors might want to test their blueprint fully end-to-end in the wizard too.
+the output gets closer to they project they have in mind. Eventually, authors might want to test their blueprint fully end-to-end in the [[wizard|https://github.com/aws/caws-blueprints/wiki/Supported-Tags]] too.
 This can be done by publishing a `preview` version by running.
 
 ```
@@ -61,7 +61,7 @@ This code would generate a single repository 'myRepo' with a sourceFile 'README.
 
 ## Asking for user input
 
-Many times authors will want to ask users for some input. The Wizard is smart enough to dynamically generate itself from the blueprint's `options`
+Many times authors will want to ask users for some input. The [[wizard|https://github.com/aws/caws-blueprints/wiki/Supported-Tags]] is smart enough to dynamically generate itself from the blueprint's `options`
 interface found at the top of the `blueprint.ts`. For example, adding a string field to this interface will prompt the user for a text input field.
 Adding a enum field will create a radio selection. See Supported Tags for more information. Just remember to add a corresponding entry in the
 `defaults.json`.
