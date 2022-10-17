@@ -63,7 +63,7 @@ new Workflow(this, repository, {/**...workflowDefinition...**/});
 
 This code would generate a single repository `myRepo` with a source file `README.md` at the root as well as the code.aws workflow.
 
-## Asking for user input
+## Asking for user input in the wizard
 
 Many times authors will want to ask users for some input. The wizard is smart enough to dynamically generate itself from the blueprint's `options`
 interface found at the top of the `blueprint.ts`. For example, adding a string field to this interface will prompt the user for a text input field.
