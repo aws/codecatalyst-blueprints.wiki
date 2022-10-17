@@ -49,7 +49,9 @@ import { SourceRepository } from '@caws-blueprint-component/caws-source-reposito
 const repository = new SourceRepository(this, { title: 'myRepo' });
 ```
 
-Things like workflows or source files live in a repository. Here’s an example of adding a file and a workflow to your repo.
+### Example 2: Adding a file and a workflow to a repo
+
+Workflows and source files live in a repository.
 
 ```
 import { SourceFile } from '@caws-blueprint-component/caws-source-repositories';
