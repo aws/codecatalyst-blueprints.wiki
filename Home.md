@@ -9,7 +9,7 @@ Documentation is contained in this folder! Please make updates directly here.
 ## What are Blueprints?
 
 Blueprint projects are projects that generate other projects. They do this by combining user input with author written code to write out the contents
-of a project during a `synthesis` step. Normally this done by the wizard as part of creating a new code.aws project. However, authors can test this
+of a project during a `synthesis` step. Normally this done by the [[wizard|https://github.com/aws/caws-blueprints/wiki/Supported-Tags]] as part of creating a new code.aws project. However, authors can test this
 process locally in any blueprint by running:
 
 ```
