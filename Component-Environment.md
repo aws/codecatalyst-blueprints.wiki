@@ -7,9 +7,9 @@ from exposed types.
 
 ### Environment Component
 
-This components allows authors to create development environments and in order to deploy their applications to the cloud.
+This components 
 
-Example 1: 
+Example 1: Creating development environments
 
 ```
 export interface Options extends ParentOptions {
@@ -21,6 +21,8 @@ export interface Options extends ParentOptions {
     }>;
 }
 ```
+
+This allows authors to deploy their applications to the cloud.
 
 This interface will generate a UI component that asks for a new Environment `myNewEnvironment` with a single account connection
 `thisIsMyFirstAccountConnection` and a role on that account connection `thisIsARole` with `['lambda', 's3', 'dynamo']` as the minimum required role
