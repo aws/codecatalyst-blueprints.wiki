@@ -1,6 +1,6 @@
 ## Adding Dependencies
 
-Often times you'll need to add packages to your blueprint, such as taking a dependency on `@caws-blueprint-component/caws-environments`. In this case, you'll need to update the `projenrc.ts` with that package in the `deps` section and then run 
+Often times you'll need to add packages to your blueprint, such as taking a dependency on `@caws-blueprint-component/caws-environments`. In this case, you'll need to update the `projenrc.ts` file with that package in the `deps` section and then run 
 ```
 yarn projen && yarn
 ```
@@ -12,7 +12,7 @@ yarn projen && yarn
 
 Blueprints use yarn for their tooling. If you mix npm and yarn you'll run into tooling problems becuase the way that dependency trees are resolved is slightly different. For your sake, stick to yarn.
 
-If you accidentally installed something with npm, just remove the generated `package-lock.json`, make sure your `projenrc.ts` is updated with the dependencies you need (`yarn projen` to regenerate from model), then run 
+If you accidentally installed something with npm, just remove the generated `package-lock.json` file, make sure your `projenrc.ts` file is updated with the dependencies you need (run `yarn projen` to regenerate from model), and then run 
 ```
 yarn
 ```
