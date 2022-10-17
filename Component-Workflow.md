@@ -8,9 +8,9 @@ workflows components that are meant to help in building and putting together wor
 import { WorkflowBuilder, Workflow } from '@caws-blueprint-component/caws-workflows'
 ```
 
-## WorkflowBuilder Component
+### Example 1: WorkflowBuilder component
 
-This is a class that helps build a workflow defintion. This can then be given over to a workflow component for rendering in a repository.
+This is a class that helps build a workflow definition. This can then be given over to a workflow component for rendering in a repository.
 
 ```
 import { WorkflowBuilder } from '@caws-blueprint-component/caws-workflows'
@@ -52,7 +52,7 @@ workflowBuilder.addBuildAction({
 });
 ```
 
-## Workflow projen Component
+### Example 2: Workflow projen component
 
 This is a projen component that writes a workflow yaml to a repository.
 
