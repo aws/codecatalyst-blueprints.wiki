@@ -35,8 +35,7 @@ The environment component requires a `name` and an `environmentType`. The minima
 }
 ```
 
-The UI component will then prompt the user for various fields and as they fill in those fields the blueprint will get a fully expanded shape. See
-below for an example. It is sometimes helpful to include this full 'mock' in the `defaults.json` for testing and development purposes.
+The UI component will then prompt the user for various fields and as they fill in those fields the blueprint will get a fully expanded shape. It is sometimes helpful to include the full 'mock' (see the below example) in the `defaults.json` for testing and development purposes.
 
 ```
 {
