@@ -10,7 +10,7 @@ const repository = new SourceRepository(this, { title: 'myRepo' });
 ```
 
 You can then add files or workflows to the created repository:
-### Adding file(s) and/or workflow(s) to a repository
+### Adding file(s) and/or workflow(s) to an existing repository
 
 ```
 import { SourceFile } from '@caws-blueprint-component/caws-source-repositories';
