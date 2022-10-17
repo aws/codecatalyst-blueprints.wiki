@@ -79,10 +79,10 @@ under `src/` you might find stuff that gets deployed as source code or under `en
 Authors generally don’t have to know this format if they are using blueprint components - each component will write to the proper place in the bundle.
 Under the hood, the bundle is used by the code.aws deployment system to create and seed various code.aws resources from the blueprint.
 
-## Why Projen?
+## What is Projen?
 
-Projen is an open-source tool that blueprints use to keep themselves updated and all “looking the same”, this tool allows us to keep blueprints
-updated at scale, even after they’ve been created. Projen is owns the configuration for a project and for the most part, it shouldn't impact most
-authors day-to-day. Occassionally, authors will need to run `yarn projen` to regenerate the configuration of their project, when they add dependencies
-or otherwise change options in the `projenrc.ts`. Projen is also the underlying generation tool blueprints to synthesize projects.
-[See projen](https://github.com/projen/projen).
+Projen is an open-source tool that blueprints use to keep themselves updated and all 'looking the same'. This tool allows us to keep blueprints
+updated at scale, even after they’ve been created. Projen owns the configuration for a project and for the most part, it shouldn't impact most
+authors from their day-to-day work. Occasionally, authors will need to run `yarn projen` to regenerate the configuration of their project, when they add dependencies
+or otherwise change options in the `projenrc.ts`. Projen is also the underlying generation tool for blueprints to synthesize projects.
+See [Projen GitHub page](https://github.com/projen/projen) for more details.
