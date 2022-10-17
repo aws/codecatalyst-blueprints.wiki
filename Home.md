@@ -67,7 +67,7 @@ This code would generate a single repository `myRepo` with a source file `README
 
 Many times authors will want to ask users for some input. The wizard is smart enough to dynamically generate itself from the blueprint's `options`
 interface found at the top of the `blueprint.ts`. For example, adding a string field to this interface will prompt the user for a text input field.
-Adding a enum field will create a radio selection. See Supported Tags for more information. Just remember to add a corresponding entry in the
+Adding a enum field will create a radio selection. See [[Wizard|https://github.com/aws/caws-blueprints/wiki/Wizard]]  for more information. Just remember to add a corresponding entry in the
 `defaults.json`.
 
 Authors can (and should!) use this user input to change how and what code they generate.
