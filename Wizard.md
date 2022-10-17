@@ -5,7 +5,7 @@ features of a blueprint's Options using [JSDOC style comments and tags](https://
 tags allow you to do things such as selecting the text displayed above an option and enable featues like input validation or making the option
 collapsible.
 
-### Example: Wizard using JSDOC comments and tags with blueprint's `Options`:
+### Example 1: Wizard using JSDOC comments and tags with blueprint's `Options`:
 
 ```
 export interface Options {
