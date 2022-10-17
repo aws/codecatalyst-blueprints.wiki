@@ -7,8 +7,6 @@ from exposed types.
 
 ### Environment Component
 
-This components 
-
 Example 1: Creating development environments
 
 ```
