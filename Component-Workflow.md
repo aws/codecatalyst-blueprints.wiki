@@ -1,4 +1,4 @@
-The workflow component can be found [here](https://github.com/aws/caws-blueprints/tree/main/packages/components/caws-workflow).
+The workflow component can be found [here](https://github.com/aws/caws-blueprints/tree/main/packages/components/caws-workflows).
 
 ## Workflow Component
 
