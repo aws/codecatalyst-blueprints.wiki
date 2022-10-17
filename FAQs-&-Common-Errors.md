@@ -12,7 +12,7 @@ yarn projen && yarn
 
 Blueprints use yarn for their tooling. If you mix npm and yarn you'll run into tooling problems becuase the way that dependency trees are resolved is slightly different. For your sake, stick to yarn.
 
-If you accidentally installed something with npm, just remove the generated `package-lock.json`, make sure your projenrc is updated with the dependencies you need (`yarn projen` to regenerate from model), then run 
+If you accidentally installed something with npm, just remove the generated `package-lock.json`, make sure your `projenrc.ts` is updated with the dependencies you need (`yarn projen` to regenerate from model), then run 
 ```
 yarn
 ```
