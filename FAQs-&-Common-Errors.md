@@ -5,7 +5,7 @@ Often times you'll need to add packages to your blueprint, such as taking a depe
 yarn projen && yarn
 ```
 
-[Projen](https://github.com/projen/projen) acts as the project model for each blueprint codebase. This allows us to push backwards compatible tooling updates by changing the way that the model renders configuration files. The package.json is one of those files that is owned by the the projen model. More accurately, it is partially owned by the projen model. Projen will respect dependency versions that are in the package.json itself, but most other options need to originate from the model.
+[Projen](https://github.com/projen/projen) acts as the project model for each blueprint codebase. This allows us to push backwards compatible tooling updates by changing the way that the model renders configuration files. The `package.json` file is one of those files that is owned by the the projen model. More accurately, it is partially owned by the projen model. Projen will respect dependency versions that are in the package.json itself, but most other options need to originate from the model.
 
 
 ## Using Yarn and NPM
