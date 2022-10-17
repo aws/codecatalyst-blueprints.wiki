@@ -2,7 +2,7 @@ The environment component can be found [here](https://github.com/aws/caws-bluepr
 
 ## Supported UI components
 
-The blueprint wizard is dynamically generated from the 'options' interface exposed through the [[wizard|https://github.com/aws/caws-blueprints/wiki/Wizard]]. Blueprints supports generating UI components
+The blueprint wizard is dynamically generated from the `options` interface exposed through the [[wizard|https://github.com/aws/caws-blueprints/wiki/Wizard]]. Blueprints supports generating UI components
 from exposed types.
 
 ### Environment Component
