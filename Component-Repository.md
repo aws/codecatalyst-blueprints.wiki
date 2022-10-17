@@ -1,6 +1,6 @@
 The repository component can be found [here](https://github.com/aws/caws-blueprints/tree/main/packages/components/caws-source-repositories).
 
-### Example: Creating a new repository
+### Example 1: Creating a new repository
 Repository component is used to create a new repository in a generated project:
 
 ```
@@ -10,7 +10,7 @@ const repository = new SourceRepository(this, { title: 'myRepo' });
 ```
 
 You can then add files or workflows to the created repository:
-### Example: Adding file(s) and/or workflow(s) to an existing repository
+### Example 2: Adding file(s) and/or workflow(s) to an existing repository
 
 ```
 import { SourceFile } from '@caws-blueprint-component/caws-source-repositories';
