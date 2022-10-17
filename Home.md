@@ -32,7 +32,7 @@ CDK stack and code.aws workflows that auto-deploy it into a customer aws account
 Typically blueprint authors have a specific type of project in mind they’d like their blueprint to generate. The typical development flow is
 progressively making updates to the `blueprint.ts` class, running `yarn blueprint:synth` to see the output under `synth/` and then doing that again as
 the output gets closer to they project they have in mind. Eventually, authors might want to test their blueprint fully end-to-end in the wizard too.
-This can be done by publishing a `preview` version by running.
+This can be done by publishing a `preview` version by running
 
 ### Publishing a Blueprint
 
