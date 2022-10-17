@@ -163,5 +163,4 @@ export interface Options extends ParentOptions {
     }
   },
 }
-
 ```
