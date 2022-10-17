@@ -85,4 +85,4 @@ Projen is an open-source tool that blueprints use to keep themselves updated and
 updated at scale, even after they’ve been created. Projen owns the configuration for a project and for the most part, it shouldn't impact most
 authors from their day-to-day work. Occasionally, authors will need to run `yarn projen` to regenerate the configuration of their project, when they add dependencies
 or otherwise change options in the `projenrc.ts`. Projen is also the underlying generation tool for blueprints to synthesize projects.
-See [Projen GitHub page](https://github.com/projen/projen) for more details.
+See [projen GitHub page](https://github.com/projen/projen) for more details.
