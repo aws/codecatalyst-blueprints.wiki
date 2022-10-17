@@ -7,9 +7,9 @@ from exposed types.
 
 ### Environment Component
 
-This components allows authors to create development environments and in order to deploy thir applications to the cloud.
+This components allows authors to create development environments and in order to deploy their applications to the cloud.
 
-example:
+Example 1: 
 
 ```
 export interface Options extends ParentOptions {
