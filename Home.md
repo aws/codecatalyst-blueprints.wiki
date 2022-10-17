@@ -34,6 +34,8 @@ progressively making updates to the `blueprint.ts` class, running `yarn blueprin
 the output gets closer to they project they have in mind. Eventually, authors might want to test their blueprint fully end-to-end in the wizard too.
 This can be done by publishing a `preview` version by running.
 
+### Publishing a Blueprint
+
 ```
 yarn blueprint:preview
 ```
