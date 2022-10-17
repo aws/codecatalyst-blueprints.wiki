@@ -61,7 +61,7 @@ new SourceFile(repository, 'README.md', 'This is the contents of my readme');
 new Workflow(this, repository, {/**...workflowDefinition...**/});
 ```
 
-This code would generate a single repository 'myRepo' with a sourceFile 'README.md' at the root and a code.aws workflow too.
+This code would generate a single repository `myRepo` with a source file `README.md` at the root as well as the code.aws workflow.
 
 ## Asking for user input
 
