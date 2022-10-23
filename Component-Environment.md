@@ -1,3 +1,7 @@
+```
+import {...} from '@caws-blueprint-component/caws-environments'
+```
+
 The environment component can be found [here](https://github.com/aws/caws-blueprints/tree/main/packages/components/caws-environments).
 
 The blueprint wizard is dynamically generated from the `Options` interface exposed through the [[wizard|https://github.com/aws/caws-blueprints/wiki/Wizard]]. Blueprints supports generating UI components
