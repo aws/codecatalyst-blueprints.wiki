@@ -1,8 +1,7 @@
-# Repository & Source Code Component
-
 ```
 import {...} from '@caws-blueprint-component/caws-source-repositories'
 ```
+# Repository & Source Code Component
 
 
 A repository is used by code.aws to store some code. It takes a name as input. Most components are stored in a repository, such as source code files, workflows, as well as other components such as MDE workspaces. The source-repository component also exports components used for managing files and static assets.
