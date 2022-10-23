@@ -1,3 +1,6 @@
+```
+import {...} from '@caws-blueprint-component/caws-workflows'
+```
 The workflow component can be found [here](https://github.com/aws/caws-blueprints/tree/main/packages/components/caws-workflows).
 
 ## What is a workflow component?
