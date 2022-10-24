@@ -36,7 +36,7 @@ text in the JSDOC style comment will be displayed as text above the option in th
 
 Here are the following JSDOC tags that a blueprint's Options will support in the frontend wizard.
 
-## @inlinePolicy <<./path/to/policy/file.json>>
+## @inlinePolicy ./path/to/policy/file.json
 
 - **Requires**: option to be a type 'Role'
 - **Usage**: Allows authors to communicate which inline policies a role needs. The policy.json path is expected to be under src code somewhere. The recommendation is to use this whenever you need a custom policy for a role.
