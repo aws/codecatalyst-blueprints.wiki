@@ -22,10 +22,10 @@ export interface Options extends ParentOptions {
 
 This allows authors to deploy their applications to the cloud.
 
-The above interface will generate a UI component that asks for a new Environment `myNewEnvironment` with a single account connection
-`thisIsMyFirstAccountConnection` and a role on that account connection `thisIsARole` with `['lambda', 's3', 'dynamo']` as the minimum required role
-capabilities. Since not all users will have account connections, it is important to check for the case where a user does not connect an account, and
-does not connect an account with a role either. This is reflected accurately in the type definition.
+The above interface will generate a UI component that asks for a new Environment `myNewEnvironment` with a single account connection `thisIsMyFirstAccountConnection` and a role on that account connection `thisIsARole` with `['lambda', 's3', 'dynamo']` as the minimum required role capabilities. Since not all users will have account connections, it is important to check for the case where a user does not connect an account, and does not connect an account with a role either. This is reflected accurately in the type definition.
+
+Roles can also be annotated with `@inlinePolicies` per [the documentation here](https://github.com/aws/caws-blueprints/wiki/Wizard#inlinepolicy-pathtopolicyfilejson).
+
 
 The environment component requires a `name` and an `environmentType`. The minimal required default shape looks like this:
 
