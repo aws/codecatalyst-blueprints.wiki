@@ -41,6 +41,16 @@ Here are the following JSDOC tags that a blueprint's Options will support in the
 - **Requires**: option to be a type 'Role'
 - **Usage**: Allows authors to communicate which inline policies a role needs. The policy.json path is expected to be under src code somewhere. The recommendation is to use this whenever you need a custom policy for a role.
 - **Example**: `@inlinePolicy ./deployment-policy.json`
+```
+environment: EnvironmentDefinition<{
+    awsAccountConnection: AccountConnection<{
+      /**
+       * @inlinePolicy ./path/to/deployment-policy.json
+       */
+      cdkRole: Role<[]>;
+    }>;
+   }>;
+```
 
 ## @validationRegex _Regex Expression_
 
