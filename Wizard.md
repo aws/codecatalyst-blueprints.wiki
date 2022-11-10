@@ -52,6 +52,22 @@ environment: EnvironmentDefinition<{
    }>;
 ```
 
+## @trustPolicy ./path/to/policy/file.json
+
+- **Requires**: option to be a type 'Role'
+- **Usage**: Allows authors to communicate which trust policies a role needs. The policy.json path is expected to be under src code somewhere. The recommendation is to use this whenever you need a custom trust policy for a role.
+- **Example**: `@inlinePolicy ./deployment-policy.json`
+```
+environment: EnvironmentDefinition<{
+    awsAccountConnection: AccountConnection<{
+      /**
+       * @trustPolicy ./path/to/trust-policy.json
+       */
+      cdkRole: Role<[]>;
+    }>;
+   }>;
+```
+
 ## @validationRegex _Regex Expression_
 
 - **Requires**: option to be a string
