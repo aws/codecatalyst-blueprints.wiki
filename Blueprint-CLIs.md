@@ -7,4 +7,5 @@ The tool takes an image and a bucket name as input, and returns the URL to the i
 To use the tool, from the repo root:
 
 `cd packages/utils/blueprint-cli/`
+
 `yarn blueprint uploadImagePublicly <path to image> <optional: bucket name>`
