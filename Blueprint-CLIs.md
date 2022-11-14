@@ -8,4 +8,6 @@ To use the tool, from the repo root:
 
 `cd packages/utils/blueprint-cli/`
 
+Then run
+
 `yarn blueprint uploadImagePublicly <path to image> <optional: bucket name>`
