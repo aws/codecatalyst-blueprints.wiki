@@ -13,18 +13,18 @@ Getting this error after a yarn upgrade: It’s complaining about the repo param
 Type 'SourceRepository' is missing the following properties from type 'SourceRepository': synthesisSteps, addSynthesisStep
 ```
 
-This is called a dependency mismatch, typically this happens when one component relies on a newer version of another component, but you've pinned that component to some older version. 
+This is called a dependency mismatch, typically this happens when one component relies on a newer version of another component, but you've pinned that component to some older version. The fix here is to make all your components rely on the same version. The version between them is sync'd
 
-The recommendation is to keep all blueprint vended packages under a latest version. ` "0.0.x",` unless you're sure you know what you're doing.
+The recommendation is to keep all blueprint vended packages under the same latest version. ` "0.0.x",` unless you're sure you know what you're doing.
 
 e.g. `package.json`
 ```
 ...
-"@caws-blueprint-component/caws-environments": "*",
-"@caws-blueprint-component/caws-source-repositories": "*",
-"@caws-blueprint-component/caws-workflows": "*",
-"@caws-blueprint-component/caws-workspaces": "*",
-"@caws-blueprint-util/blueprint-utils": "*",
+"@caws-blueprint-component/caws-environments": "^0.1.12345",
+"@caws-blueprint-component/caws-source-repositories": "^0.1.12345",
+"@caws-blueprint-component/caws-workflows": "^0.1.12345",
+"@caws-blueprint-component/caws-workspaces": "^0.1.12345",
+"@caws-blueprint-util/blueprint-utils": "^0.1.12345",
 ...
 "@caws-blueprint/blueprints.blueprint": "*",
 ```
@@ -40,4 +40,14 @@ Blueprints use yarn for their tooling. If you mix npm and yarn you'll run into t
 If you accidentally installed something with npm, just remove the generated `package-lock.json` file, make sure your `projenrc.ts` file is updated with the dependencies you need (run `yarn projen` to regenerate from model), and then run 
 ```
 yarn
+```
+
+## Upgrading tooling and component
+
+You might occasionally want to upgrade your tooling and your components to bring in new features built by the blueprints team. The recommendation is to keep all the components on the same version unless you know what you're doing.
+
+Upgrade utils and components:
+```
+yarn up @caws-blueprint-util/*
+yarn up @caws-blueprint-component/*
 ```
