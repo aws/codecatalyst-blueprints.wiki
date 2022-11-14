@@ -12,7 +12,7 @@ The tool takes an image (and optional bucket name) as input, and returns the URL
 To use the tool, make sure you have installed the blueprint cli or upgrade to the latest version.
 
 ```
-# <<switch into your preferred aws account>>
+<<switch into your preferred aws account>>
 yarn up @caws-blueprint-util/blueprint-cli
 ```
 
