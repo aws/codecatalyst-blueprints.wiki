@@ -5,5 +5,6 @@ We support a tool that enables the users to upload their own image to an S3 buck
 The tool takes an image and a bucket name as input, and returns the URL to the image that is publicly available.
 
 To use the tool, from the repo root:
+
 `cd packages/utils/blueprint-cli/`
 `yarn blueprint uploadImagePublicly <path to image> <optional: bucket name>`
