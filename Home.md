@@ -88,3 +88,16 @@ updated at scale, even after they’ve been created. Projen owns the configurati
 authors from their day-to-day work. Occasionally, authors will need to run `yarn projen` to regenerate the configuration of their project, when they add dependencies
 or otherwise change options in the `projenrc.ts`. Projen is also the underlying generation tool for blueprints to synthesize projects.
 See [projen GitHub page](https://github.com/projen/projen) for more details.
+
+## Communicating back to the user
+Many times authors will want to communicate back to users in a rich way that goes beyond validation messages. For example, if a combination of options might produce a blueprint that doesn't make a lot of sense. Blueprints support communicating error messages back to the users invoking the synthesis. The base blueprint implements `throwSynthesisError(...)` function that expects a well typed error message.
+
+```
+//blueprint.ts
+this.throwSynthesisError({
+   name: BlueprintSynthesisErrorTypes.BlueprintSynthesisError,
+   message: 'hello from the blueprint! This is a custom error communicated to the user.'
+})
+```
+
+This can be used to do complex validation via code.
