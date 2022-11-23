@@ -90,7 +90,7 @@ or otherwise change options in the `projenrc.ts`. Projen is also the underlying 
 See [projen GitHub page](https://github.com/projen/projen) for more details.
 
 ## Communicating back to the user
-Many times authors will want to communicate back to users in a rich way that goes beyond validation messages. For example, if a combination of options might produce a blueprint that doesn't make a lot of sense. Blueprints support communicating error messages back to the users invoking the synthesis. The base blueprint implements `throwSynthesisError(...)` function that expects a well typed error message.
+Many times authors will want to communicate back to users in a rich way that goes beyond validation messages. For example, if a combination of options might produce a blueprint that doesn't make a lot of sense. Blueprints support communicating error messages back to the users invoking the synthesis. The base blueprint implements `throwSynthesisError(...)` function that expects a well typed error message. You can invoke this in your blueprint like this:
 
 ```
 //blueprint.ts
