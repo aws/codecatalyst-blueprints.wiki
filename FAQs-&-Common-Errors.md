@@ -46,7 +46,7 @@ yarn
 
 You might occasionally want to upgrade your tooling and your components to bring in new features built by the blueprints team. The recommendation is to keep all the components on the same version unless you know what you're doing.
 
-Upgrade utils and components:
+Upgrade utils and components from the `root` of the package:
 ```
 yarn up @caws-blueprint-util/*
 yarn up @caws-blueprint-component/*
