@@ -40,6 +40,7 @@ Here are the following JSDOC tags that a blueprint's Options will support in the
 
 - **Requires**: option to be a type 'Role'
 - **Usage**: Allows authors to communicate which inline policies a role needs. The policy.json path is expected to be under src code somewhere. The recommendation is to use this whenever you need a custom policy for a role.
+- **Dependencies**: blueprint-cli `0.1.12` and above
 - **Example**: `@inlinePolicy ./deployment-policy.json`
 ```
 environment: EnvironmentDefinition<{
@@ -56,6 +57,7 @@ environment: EnvironmentDefinition<{
 
 - **Requires**: option to be a type 'Role'
 - **Usage**: Allows authors to communicate which trust policies a role needs. The policy.json path is expected to be under src code somewhere. The recommendation is to use this whenever you need a custom trust policy for a role.
+- **Dependencies**: blueprint-cli `0.1.12` and above
 - **Example**: `@trustPolicy ./trust-policy.json`
 ```
 environment: EnvironmentDefinition<{
