@@ -108,3 +108,9 @@ environment: EnvironmentDefinition<{
 - **Requires**: N/A
 - **Usage**: Change text field default placeholder.
 - **Example**: `@placeholder type project name here`
+
+
+# Communicating to the user mid-synthesis
+
+Its fairly common to want to communicate back to the user mid synthesis. See here for more information:
+See: https://github.com/aws/caws-blueprints/wiki#communicating-back-to-the-user
