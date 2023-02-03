@@ -42,7 +42,7 @@ If you accidentally installed something with npm, just remove the generated `pac
 yarn
 ```
 
-## Upgrading tooling and component
+## Upgrading tooling and components
 
 You might occasionally want to upgrade your tooling and your components to bring in new features built by the blueprints team. The recommendation is to keep all the components on the same version unless you know what you're doing. Versions are sync'd between components. Versions of the same number will always play nice with each other.
 
@@ -53,6 +53,6 @@ yarn up '@caws-blueprint-util/*'
 yarn up '@caws-blueprint-component/*'
 ```
 
-### ...Or
+### Another option
 1. `npm view @caws-blueprint-component/<<some-component>>` to get the latest version. 
 1. Manually increase to the latest version by setting the version in your package.json and running yarn. All components and utils should have the same version.
