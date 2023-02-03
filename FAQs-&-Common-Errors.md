@@ -53,7 +53,7 @@ yarn up '@caws-blueprint-util/*'
 yarn up '@caws-blueprint-component/*'
 ```
 
-### Otherwise
+### ...Or
 Remember that versions are sync'd between components. Versions of the same number will always play nice with each other.
 1. `npm view @caws-blueprint-component/<<some-component>>` to get the latest version. 
 1. Manually increase to the latest version by setting the version in your package.json and running yarn.
