@@ -44,7 +44,7 @@ yarn
 
 ## Upgrading tooling and component
 
-You might occasionally want to upgrade your tooling and your components to bring in new features built by the blueprints team. The recommendation is to keep all the components on the same version unless you know what you're doing.
+You might occasionally want to upgrade your tooling and your components to bring in new features built by the blueprints team. The recommendation is to keep all the components on the same version unless you know what you're doing. Versions are sync'd between components. Versions of the same number will always play nice with each other.
 
 ### If you're using yarn workspaces mono-repo
 Upgrade utils and components from the `root` of the repository:
@@ -54,6 +54,5 @@ yarn up '@caws-blueprint-component/*'
 ```
 
 ### ...Or
-Remember that versions are sync'd between components. Versions of the same number will always play nice with each other.
 1. `npm view @caws-blueprint-component/<<some-component>>` to get the latest version. 
 1. Manually increase to the latest version by setting the version in your package.json and running yarn.
