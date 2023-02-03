@@ -55,4 +55,4 @@ yarn up '@caws-blueprint-component/*'
 
 ### ...Or
 1. `npm view @caws-blueprint-component/<<some-component>>` to get the latest version. 
-1. Manually increase to the latest version by setting the version in your package.json and running yarn.
+1. Manually increase to the latest version by setting the version in your package.json and running yarn. All components and utils should have the same version.
