@@ -1,7 +1,7 @@
 Currently we support generating snapshot tests on your blueprint. Each of these tests represent a specific wizard option. Each will also power a continuous test through the blueprint health service.
 
 ## Continuous (canary) testing
-For the moment, continuous testing is stood up on behalf of authors by the blueprints infrastructure team. Dashboards are available (here)[https://w.amazon.com/bin/view/CAWS/ProjectsVertical/Blueprints/Dashboards/Production/] for amazon internal users.
+For the moment, continuous testing is stood up on behalf of authors by the blueprints infrastructure team. Dashboards are available [here](https://w.amazon.com/bin/view/CAWS/ProjectsVertical/Blueprints/Dashboards/Production/) for amazon internal users.
 
 [todo] this will change as the blueprint test service comes online.
 
