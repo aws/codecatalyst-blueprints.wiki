@@ -43,6 +43,35 @@ yarn blueprint:preview
 In the process of development authors should use components to help them build blueprints quickly. Consult the other wiki pages (e.g., [[Component Environment|https://github.com/aws/caws-blueprints/wiki/Component-Environment]], [[Component Workflow |https://github.com/aws/caws-blueprints/wiki/Component-Workflow]], [[Component Repository|https://github.com/aws/caws-blueprints/wiki/Component-Repository]]) for a full API spec,
 these components can be found in the [[current codebase|https://github.com/aws/caws-blueprints/tree/main/packages/components]].
 
+### Publishing your blueprint
+
+You must have write access to `blueprints` space in CodeCatalyst in order to publish. Ask the blueprints team for access.
+
+You'll also need to grab `CAWS_COOKIE` and set in in your environment. Steps to get `CAWS_COOKIE`:
+
+1. Navigate to the space you want to publish your blueprint to
+1. Open Developer Tools by right clicking the webpage and select 'Inspect'
+1. Navigate to Network tab
+1. Click 'Create Project' button -> Select any blueprint
+1. There will be multiple graphql calls show up in Network tab, go through their headers and look for `Cookie` field
+1. Copy only the value of `Cookie` field
+1. Paste the cookie into your terminal like so:
+```
+export CAWS_COOKIE='code-aws-sso-session=blahblahblahblah'
+// run from the root
+```
+This publishes a preview version of the blueprint designed development.
+```
+yarn blueprint:preview
+```
+
+This publishes a release version of the blueprint designed for wide consumption.
+```
+yarn blueprint:release
+```
+
+By default the blueprint will only show up in your space. Contact the blueprint space to flag your blueprints as public access.
+
 ### Repository component creating a new repository in a generated project
 
 ```
