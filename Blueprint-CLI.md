@@ -38,4 +38,4 @@ If the converter is ran for the first time, it will first create the following d
 The output blueprint assessment objects can be found in the following location:
 - `/src/snapshot-assessment-converter/assessments/assessment-objects.json`
 
-The authors can modify `user-defined-assessment-configuration.json` directly to add their own configurations.
+The authors can modify `user-defined-assessment-configuration.json` directly to add their own configurations, and then run the command again to update the output assessment objects.
