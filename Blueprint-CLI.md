@@ -5,7 +5,7 @@ The blueprint cli exposes useful tooling to help manage and work with your bluep
 
 ## Image upload tool
 
-We support a tool that enables the users to upload their own image to an S3 bucket in their account, and then distribute that image  publicly behind CloudFront. All in one command.
+We support a tool that enables the users to upload their own image to an S3 bucket in their account and then distribute that image publicly behind CloudFront by running a simple command.
 
 The tool takes an image (and optional bucket name) as input, and returns the URL to the image that is publicly available. The first time this is run per bucket, it creates a new distribution, so the image may take a few minutes to become available.
 
