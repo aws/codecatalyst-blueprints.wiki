@@ -20,3 +20,22 @@ Then run
 <<switch into your preferred aws account>>
 yarn blueprint upload-image-public <<./path/to/your/image>> <optional: optional-bucket-name>
 ```
+
+## Snapshot converter
+
+The snapshot converter tool allows blueprint authors to generate blueprint assessment objects based on existing snapshot configurations of that blueprint and some user-defined configurations.
+
+To run the converter, run the following command at the root of the blueprint folder:
+```
+yarn blueprint:snapshot-converter
+```
+
+If the converter is ran for the first time, it will first create the following directory: `/src/snapshot-assessment-converter/config`, and then generate the following three files in that directory:
+- `/src/snapshot-assessment-converter/config/minimal.json`: the smallest valid blueprint assessment object
+- `/src/snapshot-assessment-converter/config/full.json`: a blueprint assessment object that has all the fields filled out
+- `/src/snapshot-assessment-converter/config/user-defined-assessment-configuration.json`: a sample user-defined configuration file, default to be identical to `minimal.json`
+
+The output blueprint assessment objects can be found in the following location:
+- `/src/snapshot-assessment-converter/assessments/assessment-objects.json`
+
+The authors can modify `user-defined-assessment-configuration.json` directly to addd their own configurations.
