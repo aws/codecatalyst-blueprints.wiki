@@ -63,7 +63,7 @@ The output json file will contain a list of assessment objects.
 }
 ```
 
-#### Full blueprint assessment object (all fields are filled out)
+#### Full blueprint assessment object (i.e., all fields are filled out)
 
 ```
 {
