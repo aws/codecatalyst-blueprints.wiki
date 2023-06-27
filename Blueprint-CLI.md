@@ -41,3 +41,94 @@ The output blueprint assessment objects can be found in the following location:
 The authors can modify `user-defined-assessment-configuration.json` directly to add their own configurations, and then run the command again to update the output assessment objects.
 
 The output json file will contain a list of assessment objects.
+
+### Appendix
+
+#### Minimal blueprint assessment object
+
+```
+{
+  "spaceName": "sample-space-name",
+  "name": "sample-assessment-name",
+  "blueprintName": "sample-blueprint-name",
+  "schedule": {
+    "scheduleType": "ONCE"
+  },
+  "timeoutInMinutes": 60,
+  "stepConfigurations": {
+    "createStep": {
+      "assessmentProjectName": "sample-assessment-project-name"
+    }
+  }
+}
+```
+
+#### Full blueprint assessment object (all fields are filled out)
+
+```
+{
+  "spaceName": "sample-space-name",
+  "name": "sample-assessment-name",
+  "blueprintName": "sample-blueprint-name",
+  "blueprintVersion": "sample-blueprint-version",
+  "schedule": {
+    "scheduleType": "ONCE",
+    "cronSchedule": "0 * * * *"
+  },
+  "timeoutInMinutes": 60,
+  "stepConfigurations": {
+    "createStep": {
+      "assessmentProjectName": "sample-assessment-project-name",
+      "blueprintOptionsOverrides": {}
+    },
+    "workflowsStep": {
+      "timeoutInMinutes": 60,
+      "verifyWorkflowsExist": [
+        {
+          "workflowNameRegex": "[(A-Z)(a-z)]",
+          "expectedCount": 1
+        }
+      ],
+      "verifyWorkflowRunsSucceed": [
+        {
+          "workflowNameRegex": "[(A-Z)(a-z)]",
+          "expectedCount": 1
+        }
+      ]
+    },
+    "cleanupStep": {
+      "timeoutInMinutes": 60,
+      "cleanupWorkflows": [
+        {
+          "workflowNameRegex": "[(A-Z)(a-z)]"
+        }
+      ]
+    },
+    "devEnvironmentStep": {
+      "devEnvironmentConfigurations": [
+        {
+          "sourceRepositoryRegex": "[(A-Z)(a-z)]",
+          "sourceBranchName": "sample-source-branch-name",
+          "alias": "sample-alias",
+          "instanceType": "dev.standard1.medium",
+          "inactivityTimeoutMinutes": 60,
+          "ides": [
+            {
+              "name": "Cloud9",
+              "runtime": "public.ecr.aws/q6e8p2q0/cloud9-ide-runtime:latest"
+            }
+          ],
+          "persistentStorage": 16,
+          "startDevEnvironmentOnCreate": true,
+          "validateDevEnvironment": [
+            {
+              "validateDevEnvironment": true,
+              "validatePostStartEvents": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
+```
