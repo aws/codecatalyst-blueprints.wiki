@@ -1,6 +1,8 @@
 # Introduction
 
-Blueprints are reusable code packages that generate CodeCatalyst projects. They combine user input with authored code to synthesize a customized project. Blueprint authors develop and publish blueprints so others can use them to quickly setup projects. Blueprints can generate environments, source code, workflows and more. Blueprints utilize a 'synthesis' step where they execute authored blueprint code with user defaults to generate a project. They allow CodeCatalyst users to get started with pre-built projects for common use cases.  
+Blueprints are reusable code packages that generate CodeCatalyst projects. They combine user input with authored code to generate a customized project in codecatalyst. Blueprint authors develop and publish blueprints so others can use them to quickly setup projects. 
+
+Blueprints can generate environments, source code, workflows and more. Blueprints utilize a 'synthesis' step where they execute authored blueprint code with user defaults to generate a project. They allow CodeCatalyst users to get started with pre-built projects for common use cases.  
 
 ## Why Blueprints (the problem)
 [todo]
