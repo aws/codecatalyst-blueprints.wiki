@@ -31,8 +31,17 @@ generates a new project too! Except the wizard will overwrite some sections of t
 ## Blueprint ReSynthesis
 [todo]
 
+# Blueprint Development
+[todo]
 
-## Development Flow
+## Creating a new blueprint
+[todo]
+
+## Making some changes
+[todo]
+
+## Publishing a blueprint into codecatalyst
+[todo]
 
 Typically blueprint authors have a specific type of project in mind they’d like their blueprint to generate. The typical development flow is
 progressively making updates to the `blueprint.ts` class, running `yarn blueprint:synth` to see the output under `synth/` and then doing that again as
