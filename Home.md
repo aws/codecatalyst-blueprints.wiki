@@ -1,6 +1,6 @@
 # Introduction
 
-Blueprints generate CodeCatalyst projects. They are bits of code that are published as NPM packages which some user input and use that to synthesize a project. This repository contains blueprints and blueprint components that are published by the codecatalyst team. Anyone is able to create and publish their own blueprints by using the blueprint-builder.
+Blueprints are reusable code packages that generate CodeCatalyst projects. They combine user input with authored code to synthesize a customized project. Blueprint authors develop and publish blueprints so others can use them to quickly setup projects. Blueprints can generate environments, source code, workflows and more. Blueprints utilize a 'synthesis' step where they execute authored blueprint code with user defaults to generate a project. They allow CodeCatalyst users to get started with pre-built projects for common use cases.  
 
 ## Why Blueprints (the problem)
 [todo]
