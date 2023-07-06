@@ -1,15 +1,10 @@
 ## Introduction
 
-Blueprints generate code.aws projects. They are constructs that take some user input and use that to synthesize a project. This repository contains
-blueprints and blueprint components that are published by the code.aws team, anyone will eventually be able to create and publish their own blueprints by using the
-blueprint-builder.
-
-Documentation is contained in this folder! Please make updates directly here.
+Blueprints generate CodeCatalyst projects. They are bits of code that are published as NPM packages which some user input and use that to synthesize a project. This repository contains blueprints and blueprint components that are published by the codecatalyst team. Anyone is able to create and publish their own blueprints by using the blueprint-builder.
 
 ## What are Blueprints?
 
-Blueprint projects are projects that generate other projects. They do this by combining user input with author written code to write out the contents
-of a project during a `synthesis` step. Normally this done by the [[wizard|https://github.com/aws/caws-blueprints/wiki/Wizard]] as part of creating a new code.aws project. However, authors can test this
+Blueprint projects are projects that generate other projects. They do this by combining user input with author written code to write out the contents of a project during a `synthesis` step. Normally this done by the [[wizard|https://github.com/aws/caws-blueprints/wiki/Wizard]] as part of creating a new codecatalyst project. However, authors can test this
 process locally in any blueprint by running:
 
 ```
