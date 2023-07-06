@@ -1,6 +1,6 @@
 # Introduction
 
-Blueprints are code packages that generate projects. Authors publish blueprints which users input options into, and the blueprint uses that input to create a project. The codecatalyst team publishes several official blueprints, but anyone can make their own using the blueprint builder and blueprint components (contained in this repository). Blueprints ask the user for input, then combine that with the blueprint's logic to output a project bundle, which Codecatalyst uses to make new resources. Blueprints often generate common files, configurations and workflows for a project 'type'.
+Blueprints are code packages that generate projects. Authors publish blueprints which take user input options. Based on those options, the blueprint creates a project. The codecatalyst team publishes several official blueprints (contained here), but anyone can make their own using the blueprint builder and blueprint components. 
 
 ## The problem with templates
 
@@ -14,19 +14,17 @@ Blueprints are living documents that can automatically (and safely) update all p
 Blueprints can generate code in any language and create almost any CodeCatalyst resource. Blueprints can, for example, set up a web application project that contains a CDK stack and CodeCatalyst workflows that auto-deploys into an aws account.
 
 # What are Blueprints?
-[todo]
+Blueprints are bits of code published as NPM packages which are used to generate projects in codecatalyst. Blueprints can ask the user for input, then combine that with the blueprint's logic to output a project bundle, which Codecatalyst uses to make new resources. Blueprints often generate common files, configurations and workflows for a project 'type'.
 
 ## Blueprint Synthesis
-Blueprint projects are projects that generate other projects. They do this by combining user input with author written code to write out the contents of a project during a `synthesis` step. Normally this done by the [[wizard|https://github.com/aws/caws-blueprints/wiki/Wizard]] as part of creating a new codecatalyst project. However, authors can test this
-process locally in any blueprint by running:
+Synthesis is the process of generating a CodeCatalyst project bundle that represents all the source code, configuration, and resources in a project. This bundle is then handed over to CodeCatalyst deployment APIs to deploy into a project.
 
+This process can be run locally while developing a blueprint to emulate project creation without actually having to create a project in codecatalyst.
 ```
-yarn blueprint:synth
+yarn blueprint:synth             # fast mode
+yarn blueprint:synth --cache     # wizard emulation mode
 ```
-
-Authors will see the blueprint execute itself by calling the main blueprint.ts class with whatever is in the `defaults.json`. It’ll generate a new project
-bundle under the `synth/` folder. Whatever ends up here is the project that a blueprint generates. This is exactly what the wizard does when it
-generates a new project too! Except the wizard will overwrite some sections of the `defaults.json` with user input (if it's entered).
+Authors will see the blueprint execute itself by calling the main `blueprint.ts` class with predefined `wizard-options/` over the `defaults.json`. It’ll generate a new project bundle under the `synth/proposed-bundle/` folder. Whatever ends up here is the project bundle that a blueprint generates.
 
 ## Blueprint ReSynthesis
 [todo]
