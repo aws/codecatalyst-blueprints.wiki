@@ -11,7 +11,7 @@ Blueprints are living documents that can automatically (and safely) update all p
 
 ## What can be generated with a Blueprint?
 
-Blueprints can generate code in any language and be used to create almost any CodeCatalyst resource. Blueprints can, for example, set up a web application project that contains a CDK stack and CodeCatalyst workflows that auto-deploys into an aws account.
+Blueprints can generate code in any language and create almost any CodeCatalyst resource. Blueprints can, for example, set up a web application project that contains a CDK stack and CodeCatalyst workflows that auto-deploys into an aws account.
 
 # What are Blueprints?
 [todo]
