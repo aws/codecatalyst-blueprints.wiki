@@ -9,6 +9,10 @@ Traditionally, teams use templates to get started in the 'right way'. However, p
 Thats why we built blueprints. Blueprints make standards a living, evolving concept rather than a static or point-in-time reference. 
 Blueprints are living documents that can automatically (and safely) update all projects built from them as standards change over time. This means you can define and iterate on best practices in your blueprint, and then safely push those updates to all associated projects, creating multiple pull requests along the way. [See blueprint resynthesis](todo-link)
 
+## What can be generated with a Blueprint?
+
+Blueprints can ask users for a variety of inputs and generate almost any CodeCatalyst resource. They are fully capable of generating code in any language. Blueprints can, for example, set up a web application project that contains a CDK stack and CodeCatalyst workflows that auto-deploys into an aws account.
+
 # What are Blueprints?
 [todo]
 
@@ -27,12 +31,6 @@ generates a new project too! Except the wizard will overwrite some sections of t
 ## Blueprint ReSynthesis
 [todo]
 
-## What can be generated with a Blueprint?
-
-Blueprints can ask users for a variety of inputs and generate almost any code.aws resource. Blueprints can ask users for many different types of
-input, like aws account connections and can generate most code.aws resources such as environments, source code, issues, etc. They are fully capable of
-generating code in any language too. By combining these components, blueprints can, for example, set up a web application project that contains a
-CDK stack and code.aws workflows that auto-deploy it into a customer aws account.
 
 ## Development Flow
 
