@@ -24,10 +24,29 @@ This process can be run locally while developing a blueprint to emulate project 
 yarn blueprint:synth             # fast mode
 yarn blueprint:synth --cache     # wizard emulation mode
 ```
-Authors will see the blueprint execute itself by calling the main `blueprint.ts` class with predefined `wizard-options/` over the `defaults.json`. It’ll generate a new project bundle under the `synth/proposed-bundle/` folder. Whatever ends up here is the project bundle that a blueprint generates.
+For each option in the `wizard-options/`, Authors will see the blueprint execute itself by calling the main `blueprint.ts` class with that option merged on `defaults.json`. It’ll generate a new project bundle under the `synth/synth.<option-name>/proposed-bundle/` folder. Whatever ends up here is the project bundle that a blueprint generates given that set of options.
 
-## Blueprint ReSynthesis
-[todo]
+## Blueprint Resynthesis
+Resynthesis is the process of rerunning blueprint synthesis with updated versions or options to propagate fixes and changes into existing projects. 
+- Blueprint authors can define custom merge strategies in the blueprint code. 
+- Blueprint authors define ownership boundaries in a `.ownership-file` file to specify which parts of the codebase a blueprint is allowed to update. The blueprint can propose updates to this file, but project developers ultimately control it. 
+
+Blueprint resynthesis happens in two phases. First, it synthesizes a new bundle with the latest blueprint version and options. Then, it synthesizes a bundle with the old blueprint version and options as the common ancestor. For each file in both bundles, it finds a matching glob and strategy in the `.ownership-file` file to generate a 'resolved' file for the output. If no match is found, it performs a three-way merge by default. The 'resolved' bundle is then sent to CodeCatalyst deployment APIs which create pull requests as needed.
+
+
+Resynthesis can be run locally to allow blueprint authors to reason about and test updates locally before deploying them. 
+```
+yarn blueprint:resynth             # fast mode
+yarn blueprint:resynth --cache     # wizard emulation mode
+```
+For each option in the `wizard-options/`, Authors will see the blueprint execute resynthesis by calling the main `blueprint.ts` class with that option merged on `defaults.json`. It’ll generate several new project bundles under the `synth/resynth.<option-name>/` folder.
+```
+proposed-bundle - this is the output of a synthesis
+existing-bundle - this is the existing code in your project (stable after the first generation)
+ancestor-bundle - this is a common ancestor of proposed and exisiting
+resolved-bundle - this is the bundle that is used to open PRs into your project
+```
+The contents of the resolved bundle are used for opening PRs into projects.
 
 # Blueprint Development
 [todo]
