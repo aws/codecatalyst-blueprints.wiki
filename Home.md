@@ -1,11 +1,13 @@
 # Introduction
 
-Blueprints are reusable code packages that generate CodeCatalyst projects. They combine user input with authored code to generate a customized project in codecatalyst. Blueprint authors develop and publish blueprints so others can use them to quickly setup projects. 
+Blueprints are code packages that generate projects. Authors publish blueprints which users input options into, and the blueprint uses that input to create a project. The codecatalyst team publishes official blueprints, but anyone can make their own using the blueprint builder and blueprint components (contained in this repository). Blueprints ask the user for input, then combine that with the blueprint's logic to output a project bundle, which Codecatalyst uses to make new resources. Blueprints often generate common files, configurations and workflows for a project 'type'.
 
-Blueprints can generate environments, source code, workflows and more. Blueprints utilize a 'synthesis' step where they execute authored blueprint code with user defaults to generate a project. They allow CodeCatalyst users to get started with pre-built projects for common use cases.  
+## Why Blueprints?
 
-## Why Blueprints (the problem)
-[todo]
+Projects created from traditional templates become outdated as soon as the template standards change, requiring tedious manual updates to all prior projects just to adopt the latest changes. Practically, this makes templates useless for defining or enforcing standards or best practices.
+
+Thats why we built blueprints. Blueprints make standards a living, evolving concept rather than a static or point-in-time reference. 
+Blueprints are living documents that can automatically (and safely) update all projects built from them as standards evolve over time. This means you can define and iterate on best practices in your blueprint, and then safely push updates to all associated projects, creating multiple pull requests along the way. [See blueprint resynthesis](todo-link)
 
 # What are Blueprints?
 [todo]
