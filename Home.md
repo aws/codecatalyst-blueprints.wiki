@@ -3,14 +3,12 @@
 Blueprints generate CodeCatalyst projects. They are bits of code that are published as NPM packages which some user input and use that to synthesize a project. This repository contains blueprints and blueprint components that are published by the codecatalyst team. Anyone is able to create and publish their own blueprints by using the blueprint-builder.
 
 ## Why Blueprints (the problem)
+[todo]
 
 # What are Blueprints?
-
+[todo]
 
 ## Blueprint Synthesis
-
-## Blueprint ReSynthesis
-
 Blueprint projects are projects that generate other projects. They do this by combining user input with author written code to write out the contents of a project during a `synthesis` step. Normally this done by the [[wizard|https://github.com/aws/caws-blueprints/wiki/Wizard]] as part of creating a new codecatalyst project. However, authors can test this
 process locally in any blueprint by running:
 
@@ -21,6 +19,9 @@ yarn blueprint:synth
 Authors will see the blueprint execute itself by calling the main blueprint.ts class with whatever is in the `defaults.json`. It’ll generate a new project
 bundle under the `synth/` folder. Whatever ends up here is the project that a blueprint generates. This is exactly what the wizard does when it
 generates a new project too! Except the wizard will overwrite some sections of the `defaults.json` with user input (if it's entered).
+
+## Blueprint ReSynthesis
+[todo]
 
 ## What can be generated with a Blueprint?
 
