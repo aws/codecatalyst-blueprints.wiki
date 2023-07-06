@@ -43,7 +43,7 @@ For each option in the `wizard-options/`, Authors will see the blueprint execute
 ```
 proposed-bundle - this is the output of a synthesis
 existing-bundle - this is the existing code in your project (stable after the first generation)
-ancestor-bundle - this is a common ancestor of proposed and exisiting
+ancestor-bundle - this is a common ancestor of proposed-bundle and existing-bundle
 resolved-bundle - this is the bundle that is used to open PRs into your project
 ```
 The contents of the resolved bundle are used for opening PRs into projects.
