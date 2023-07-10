@@ -1,6 +1,6 @@
 # Introduction
 
-Blueprints are code packages that generate projects. Authors publish blueprints which take user input options. Based on those options, the blueprint creates a project. The codecatalyst team publishes several official blueprints (contained here), but anyone can make their own using the blueprint builder and blueprint components. 
+Blueprints are code packages that generate projects. Authors publish blueprints into codecatalyst. Blueprints take user input options and based on the options, the blueprint creates (or modifies) a project. The codecatalyst team publishes several official blueprints (contained here), but anyone can make their own using the blueprint builder and blueprint components. 
 
 ## The problem we're solving
 
