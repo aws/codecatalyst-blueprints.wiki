@@ -2,7 +2,7 @@
 
 Blueprints are code packages that generate projects. Authors publish blueprints which take user input options. Based on those options, the blueprint creates a project. The codecatalyst team publishes several official blueprints (contained here), but anyone can make their own using the blueprint builder and blueprint components. 
 
-## The problem with templates
+## The problem we're solving
 
 Traditionally, teams use templates to get started in the 'right way'. However, projects created from traditional templates become outdated as soon as the template standards change, requiring tedious manual updates to all prior projects just to adopt the latest changes. In practice this makes templates useless for defining, enforcing, or evolving best practices.
 
