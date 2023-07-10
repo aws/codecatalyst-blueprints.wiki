@@ -7,7 +7,7 @@ Blueprints are code packages that generate projects. Authors publish blueprints 
 Traditionally, teams use templates to get started in the 'right way'. However, projects created from traditional templates become outdated as soon as the template standards change, requiring tedious manual updates to all prior projects just to adopt the latest changes. In practice this makes templates useless for defining, enforcing, or evolving best practices.
 
 Thats why we built blueprints. Blueprints make standards a living, evolving concept rather than a static or point-in-time reference. 
-Blueprints are living documents that can automatically (and safely) update all projects built from them as standards change over time. This means you can define and iterate on best practices in your blueprint, and then safely push those updates to all associated projects, creating multiple pull requests along the way. [See blueprint resynthesis](todo-link)
+Blueprints are living documents that can automatically (and safely) update all projects built from them as standards change over time. This means you can define and iterate on best practices in your blueprint, and then safely push those updates to all associated projects, creating multiple pull requests along the way. How does this work? [See blueprint resynthesis](todo-link)
 
 ## What can be generated with a Blueprint?
 
