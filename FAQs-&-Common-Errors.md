@@ -49,8 +49,12 @@ You might occasionally want to upgrade your tooling and your components to bring
 ### If you're using yarn workspaces mono-repo
 Upgrade utils and components from the `root` of the repository:
 ```
-yarn up '@caws-blueprint-util/*'
-yarn up '@caws-blueprint-component/*'
+yarn up '@amazon-codecatalyst/*'
+```
+
+or (if not using a mono-repo)
+```
+yarn upgrade --pattern @amazon-codecatalyst/*
 ```
 
 ### Another option
