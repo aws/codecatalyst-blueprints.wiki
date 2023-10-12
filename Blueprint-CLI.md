@@ -21,6 +21,8 @@ Then run
 yarn blueprint upload-image-public <<./path/to/your/image>> <optional: optional-bucket-name>
 ```
 
+A URL to your image will be generated. However, the URL may not be available immediately as it requires some time for the CloudFront distribution to be deployed. Check the distribution status to get the latest deployment status.
+
 ## Snapshot converter
 
 The snapshot converter tool allows blueprint authors to generate blueprint assessment objects based on existing snapshot configurations of that blueprint and some user-defined configurations.
