@@ -109,6 +109,12 @@ environment: EnvironmentDefinition<{
 - **Usage**: Change text field default placeholder.
 - **Example**: `@placeholder type project name here`
 
+## @hidden _boolean (Optional)_
+
+- **Requires**: N/A
+- **Usage**: Hide field from user. Defaults to true.
+- **Example**: `@hidden`
+
 
 # Communicating to the user mid-synthesis
 
