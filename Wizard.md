@@ -121,6 +121,18 @@ environment: EnvironmentDefinition<{
 - **Usage**: Hide field from user unless validation check fails. Defaults to true.
 - **Example**: `@hidden`
 
+## @button _boolean (Optional)_
+
+- **Requires**: N/A
+- **Usage**: Annotation must be on a boolean property. Will add a button that will synthesize as 'true' when clicked. Not a toggle.
+- **Example**: 
+```
+/**
+  * @button
+  */
+buttonExample: boolean;
+```
+
 
 # Communicating to the user mid-synthesis
 
