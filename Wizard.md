@@ -97,12 +97,6 @@ environment: EnvironmentDefinition<{
 - **Usage**: Change option display name. Allows formats other than camelCase for the display name.
 - **Example**: `@displayName Blueprint Name`
 
-## @textArea _number (Optional)_
-
-- **Requires**: N/A
-- **Usage**: Converts string input into a text area component for larger bodies of text. Adding a number defines the number of rows. Default is 5 rows.
-- **Example**: `@textArea 10`
-
 ## @defaultEntropy _number_
 
 - **Requires**: option to be a string
@@ -114,6 +108,12 @@ environment: EnvironmentDefinition<{
 - **Requires**: N/A
 - **Usage**: Change text field default placeholder.
 - **Example**: `@placeholder type project name here`
+
+## @textArea _number (Optional)_
+
+- **Requires**: N/A
+- **Usage**: Converts string input into a text area component for larger bodies of text. Adding a number defines the number of rows. Default is 5 rows.
+- **Example**: `@textArea 10`
 
 ## @hidden _boolean (Optional)_
 
