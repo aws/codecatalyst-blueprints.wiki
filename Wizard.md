@@ -112,7 +112,7 @@ environment: EnvironmentDefinition<{
 ## @hidden _boolean (Optional)_
 
 - **Requires**: N/A
-- **Usage**: Hide field from user. Defaults to true.
+- **Usage**: Hide field from user unless validation check fails. Defaults to true.
 - **Example**: `@hidden`
 
 
