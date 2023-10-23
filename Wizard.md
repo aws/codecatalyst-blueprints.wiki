@@ -133,6 +133,34 @@ environment: EnvironmentDefinition<{
 buttonExample: boolean;
 ```
 
+## @showName _boolean (Optional)_
+
+- **Requires**: N/A
+- **Usage**: Only works on an account connection type. Will show hidden name input. defaults to 'default_environment'.
+- **Example**: 
+```
+/**
+  * @showName true
+  */
+accountConnection: AccountConnection<{
+    ...
+}>;
+```
+
+## @showEnvironmentType _boolean (Optional)_
+
+- **Requires**: N/A
+- **Usage**: Only works on an account connection type. Will show hidden environment type dropdown. All connections default to production. Options are 'Non-production' or 'Production'.
+- **Example**: 
+```
+/**
+  * @showEnvironmentType true
+  */
+accountConnection: AccountConnection<{
+    ...
+}>;
+```
+
 
 # Communicating to the user mid-synthesis
 
