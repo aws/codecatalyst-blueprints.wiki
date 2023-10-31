@@ -159,8 +159,19 @@ accountConnection: AccountConnection<{
 accountConnection: AccountConnection<{
     ...
 }>;
-```
 
+```
+## @forceDefault _boolean (Optional)_
+
+- **Requires**: N/A
+- **Usage**: This will use the default value provided by the blueprint author instead of the value that was used to previously by the user.
+- **Example**: 
+```
+/**
+  * @forceDefault
+  */
+forceDeafultExample: any;
+```
 
 # Communicating to the user mid-synthesis
 
