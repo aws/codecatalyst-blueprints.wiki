@@ -179,7 +179,7 @@ Its fairly common to want to communicate back to the user mid synthesis. See her
 See: https://github.com/aws/caws-blueprints/wiki#communicating-back-to-the-user
 
 
-## Region Component
+# Region Component
 
 The Region type can be added to the blueprint's Options interface to generate a component in the blueprint [wizard](https://github.com/aws/caws-blueprints/wiki/Wizard) that allows users to input one or more AWS regions. 
 
