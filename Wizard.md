@@ -220,6 +220,7 @@ export interface Options extends ParentOptions {
 ```
 
 Wizard UI:
+
 <img width="576" alt="Region multiselect" src="https://github.com/aws/codecatalyst-blueprints/assets/131792194/b996b473-1dec-431d-926a-6bc900f7edcb">
 
 <img width="564" alt="Region multiselect expanded" src="https://github.com/aws/codecatalyst-blueprints/assets/131792194/eebb0c38-9ee6-4f36-ab17-c97d9721d52a">
