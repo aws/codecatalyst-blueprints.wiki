@@ -179,7 +179,7 @@ Its fairly common to want to communicate back to the user mid synthesis. See her
 See: https://github.com/aws/caws-blueprints/wiki#communicating-back-to-the-user
 
 
-# Region Component
+# Region Selector
 
 The Region type can be added to the blueprint's Options interface to generate a component in the blueprint [wizard](https://github.com/aws/caws-blueprints/wiki/Wizard) that allows users to input one or more AWS regions. 
 
@@ -237,17 +237,4 @@ export interface Options extends ParentOptions {
   region: Region<['*']>;
 }
 ```
-
-
-### Annotations
-
-JSDOC tags can be added to each field in the Options interface to customize how a field will appear and behave in the wizard. For the Region type, the following tags will be supported:
-
-The `@displayName` annotation can be used by blueprint authors to change the field’s label in the wizard.
-
-Example: `@displayName AWS Region`
-
-The `@placeholder` annotation can be used by blueprint authors to change the Select/Multiselect component’s placeholder.
-
-Example: `@placeholder Choose AWS Region`
 
