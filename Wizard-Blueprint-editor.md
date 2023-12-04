@@ -5,7 +5,7 @@ features of a blueprint's Options using [JSDOC style comments and tags](https://
 tags allow you to do things such as selecting the text displayed above an option and enable features like input validation or making the option
 collapsible. The wizard works by interpreting an AST (abstract syntax tree) generated from the typescript type from the options interface. The wizard configures itself to automatically to the type described as best as it can. Not all types are supported.
 
-### Example 1: Wizard using JSDOC comments and tags with blueprint's `Options`:
+### Quick example: Wizard using JsDoc comments and tags with blueprint's `Options`:
 
 ```
 export interface Options {
@@ -32,22 +32,10 @@ export interface Options {
 The display name of each option of the `Options` interface will appear in [camelCase](https://en.wikipedia.org/wiki/Camel_case) format by default. Plain
 text in the JSDOC style comment will be displayed as text above the option in the wizard.
 
-## Annotations
-
-JSDOC tags can be added to each field in the Options interface to customize how a field will appear and behave in the wizard. For the Region type, the following tags will be supported:
-
-The `@displayName` annotation can be used by blueprint authors to change the field’s label in the wizard.
-
-Example: `@displayName AWS Region`
-
-The `@placeholder` annotation can be used by blueprint authors to change the Select/Multiselect component’s placeholder.
-
-Example: `@placeholder Choose AWS Region`
-
 # Supported Types
 The Wizard attempts to support the full array of typescript types. At the moment we do not yet support the entire set of typescript types. This is a list of the type definitions we currently support, as well as how they render on the UI.
 
-## number
+## Number selector
 - **Requires**: option to be a type 'Number'
 - **Usage**: Allows authors to ask the wizard to generate a number input field.
 - **Example**: `age: number`
@@ -59,8 +47,17 @@ The Wizard attempts to support the full array of typescript types. At the moment
 ```
 
 
+# Supported JsDoc Annotations
 
-# Supported Tag Annotations
+JSDOC tags can be added to each field in the Options interface to customize how a field will appear and behave in the wizard. For the Region type, the following tags will be supported:
+
+The `@displayName` annotation can be used by blueprint authors to change the field’s label in the wizard.
+
+Example: `@displayName AWS Region`
+
+The `@placeholder` annotation can be used by blueprint authors to change the Select/Multiselect component’s placeholder.
+
+Example: `@placeholder Choose AWS Region`
 
 Here are the following JSDOC tags that a blueprint's Options will support in the frontend wizard.
 
