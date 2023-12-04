@@ -191,7 +191,6 @@ forceDeafultExample: any;
 Its fairly common to want to communicate back to the user mid synthesis. See here for more information:
 See: https://github.com/aws/caws-blueprints/wiki#communicating-back-to-the-user
 
-
 # Region Selector
 
 The Region type can be added to the blueprint's Options interface to generate a component in the blueprint [wizard](https://github.com/aws/caws-blueprints/wiki/Wizard) that allows users to input one or more AWS regions. 
@@ -250,4 +249,8 @@ export interface Options extends ParentOptions {
   region: Region<['*']>;
 }
 ```
+# Environment Selector
 
+The environment selector renders a selection panel for an AWS account connection. See [environments]() for more information.
+
+# Supported Types
