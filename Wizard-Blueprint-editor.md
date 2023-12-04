@@ -44,6 +44,22 @@ The `@placeholder` annotation can be used by blueprint authors to change the Sel
 
 Example: `@placeholder Choose AWS Region`
 
+# Supported Types
+The Wizard attempts to support the full array of typescript types. At the moment we do not yet support the entire set of typescript types. This is a list of the type definitions we currently support, as well as how they render on the UI.
+
+## number
+- **Requires**: option to be a type 'Number'
+- **Usage**: Allows authors to ask the wizard to generate a number input field.
+- **Dependencies**: blueprint-cli `0.1.12` and above
+- **Example**: `age: number`
+```
+{
+  age: number
+  ...
+}
+```
+
+
 
 # Supported Tag Annotations
 
@@ -251,6 +267,4 @@ export interface Options extends ParentOptions {
 ```
 # Environment Selector
 
-The environment selector renders a selection panel for an AWS account connection. See [environments]() for more information.
-
-# Supported Types
+The environment selector renders a selection panel for an AWS account connection. See [environments]() for more information. https://github.com/aws/codecatalyst-blueprints/wiki/Component-Environment
