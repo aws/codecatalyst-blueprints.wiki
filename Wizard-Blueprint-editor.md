@@ -35,8 +35,8 @@ text in the JSDOC style comment will be displayed as text above the option in th
 # Supported Types
 The Wizard attempts to support the full array of typescript types. At the moment we do not yet support the entire set of typescript types. This is a list of the type definitions we currently support, as well as how they render on the UI.
 
-## Number selector
-- **Requires**: option to be a type 'Number'
+## Number
+- **Requires**: option to be a type 'number'
 - **Usage**: Allows authors to ask the wizard to generate a number input field.
 - **Example**: `age: number`
 ```
@@ -46,6 +46,61 @@ The Wizard attempts to support the full array of typescript types. At the moment
 }
 ```
 
+## String
+- **Requires**: option to be a type 'string'
+- **Usage**: Allows authors to ask the wizard to generate a string input field.
+- **Example**: `name: string`
+```
+{
+  name: string
+  ...
+}
+```
+
+## String list
+- **Requires**: option to be an array of type 'string'
+- **Usage**: Allows authors to ask the wizard to generate a string list input.
+- **Example**: `nameList: string[]`
+```
+{
+  nameList: string[];
+  ...
+}
+```
+
+## Checkbox
+- **Requires**: option to be a type 'boolean'
+- **Usage**: Allows authors to ask the wizard to generate a checkbox.
+- **Example**: `isProduction: boolean`
+```
+{
+  isProduction: boolean
+  ...
+}
+```
+
+## Radio
+- **Requires**: option to be a union of 3 or fewer strings
+- **Usage**: Allows authors to ask the wizard to generate a radio selected.
+- **Example**: `color: 'red' | 'blue' | 'green'`
+```
+{
+  color: 'red' | 'blue' | 'green';
+  ...
+}
+```
+
+
+## Dropdown
+- **Requires**: option to be a union of 4 or more strings
+- **Usage**: Allows authors to ask the wizard to generate a dropdown.
+- **Example**: `runtimes: 'nodejs' | 'python' | 'java' | 'dotnetcore' | 'ruby'`
+```
+{
+  runtimes: 'nodejs' | 'python' | 'java' | 'dotnetcore' | 'ruby';
+  ...
+}
+```
 
 # Supported JsDoc Annotations
 
