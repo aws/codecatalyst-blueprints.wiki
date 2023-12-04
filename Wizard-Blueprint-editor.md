@@ -50,7 +50,6 @@ The Wizard attempts to support the full array of typescript types. At the moment
 ## number
 - **Requires**: option to be a type 'Number'
 - **Usage**: Allows authors to ask the wizard to generate a number input field.
-- **Dependencies**: blueprint-cli `0.1.12` and above
 - **Example**: `age: number`
 ```
 {
