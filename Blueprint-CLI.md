@@ -17,9 +17,12 @@ yarn && yarn build
 yarn up @amazon-codecatalyst/blueprint-util.cli
 ```
 
-Then run
+Then, at the root of the repository, run the following commands:
 ```
 <<switch into your preferred aws account>>
+
+cd packages/utils/blueprint-cli
+
 yarn blueprint upload-image-public <<./path/to/your/image>> <optional: optional-bucket-name>
 ```
 
