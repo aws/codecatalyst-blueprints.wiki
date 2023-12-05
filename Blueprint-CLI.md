@@ -12,6 +12,8 @@ The tool takes an image path in the local storage (and optional bucket name) as 
 To use the tool, make sure you have installed the blueprint cli or upgrade to the latest version.
 
 ```
+yarn && yarn build
+
 yarn up @amazon-codecatalyst/blueprint-util.cli
 ```
 
