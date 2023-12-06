@@ -104,14 +104,14 @@ The Wizard attempts to support the full array of typescript types. At the moment
 
 ## Expandable section
 - **Requires**: option to be an object
-- **Usage**: Allows authors to ask the wizard to generate an expandable section.
+- **Usage**: Allows authors to ask the wizard to generate an expandable section. Options in the object will be nested inside the expandable section in the wizard.
 
 **Example**:
 ```
  {
      expandableSectionTitle: {
-         name: string;
-         age: number;
+         nestedString: string;
+         nestedNumber: number;
      }
 }
 ```
