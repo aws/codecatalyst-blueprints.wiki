@@ -1,10 +1,4 @@
-We currently support generated snapshot tests across multiple configurations of your blueprint. Each of these test configurations represent a specific wizard option and will power a continuous test through the blueprint health service.
-
-## Continuous (canary) testing
-For the moment, continuous testing is stood up on behalf of authors by the blueprints infrastructure team. Dashboards are available [here](https://w.amazon.com/bin/view/CAWS/ProjectsVertical/Blueprints/Dashboards/Production/) for amazon internal users.
-
-[todo] this will change as the blueprint test service comes online.
-
+We currently support generated snapshot tests across multiple configurations of your blueprint.
 ## Snapshot testing
 
 Blueprints support [snapshot testing](https://jestjs.io/docs/snapshot-testing) on configurations provided by blueprint authors. These configurations are partial overrides that are deep merged on top of the `defaults.json` file at the root of a blueprint.
