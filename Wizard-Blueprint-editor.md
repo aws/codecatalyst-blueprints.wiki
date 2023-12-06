@@ -102,6 +102,20 @@ The Wizard attempts to support the full array of typescript types. At the moment
 }
 ```
 
+## Expandable section
+- **Requires**: option to be an object
+- **Usage**: Allows authors to ask the wizard to generate an expandable section.
+
+**Example**:
+```
+ {
+     expandableSectionTitle: {
+         name: string;
+         age: number;
+     }
+}
+```
+
 # Supported JsDoc Annotations
 
 JSDOC tags can be added to each field in the Options interface to customize how a field will appear and behave in the wizard. For the Region type, the following tags will be supported:
