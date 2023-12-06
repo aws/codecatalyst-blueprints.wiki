@@ -116,7 +116,7 @@ The Wizard attempts to support the full array of typescript types. At the moment
 }
 ```
 
-Other support option types include the [Region selector](https://github.com/aws/codecatalyst-blueprints/wiki/Wizard-Blueprint-editor#region-selector) and [Environment selector](https://github.com/aws/codecatalyst-blueprints/wiki/Wizard-Blueprint-editor#environment-selector).
+Other supported option types include the [Region selector](https://github.com/aws/codecatalyst-blueprints/wiki/Wizard-Blueprint-editor#region-selector) and [Environment selector](https://github.com/aws/codecatalyst-blueprints/wiki/Wizard-Blueprint-editor#environment-selector).
 
 # Supported JsDoc Annotations
 
