@@ -79,9 +79,9 @@ The Wizard attempts to support the full array of typescript types. At the moment
 }
 ```
 
-## Radio / dropdown
+## Radio
 - **Requires**: option to be a union of 3 or fewer strings
-- **Usage**: Allows authors to ask the wizard to generate a radio selected. When there are 4+ items this renders as a dropdown
+- **Usage**: Allows authors to ask the wizard to generate a radio selected. Note: When there are 4+ items this renders as a dropdown
 - **Example**: `color: 'red' | 'blue' | 'green'`
 ```
 {
