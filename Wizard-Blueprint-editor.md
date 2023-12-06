@@ -334,4 +334,4 @@ export interface Options extends ParentOptions {
 ```
 # Environment Selector
 
-The environment selector renders a selection panel for an AWS account connection. See [environments]() for more information. https://github.com/aws/codecatalyst-blueprints/wiki/Component-Environment
+The environment selector renders a selection panel for an AWS account connection. See [environments](https://github.com/aws/codecatalyst-blueprints/wiki/Component-Environment) for more information.
