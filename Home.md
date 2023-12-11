@@ -1,126 +1,76 @@
-# Introduction
+# Blueprints in Amazon CodeCatalyst
 
-Blueprints are code packages that generate projects. Authors publish blueprints into codecatalyst. Blueprints take user input options and based on the options, the blueprint creates (or modifies) a project. The codecatalyst team publishes several official blueprints (contained here), but anyone can make their own using the blueprint builder and blueprint components. 
+Blueprints are bits of code published as NPM packages that generate projects in Amazon CodeCatalyst. A blueprint takes user input options, combines the input options with the blueprint's logic to output a project bundle, which Codecatalyst uses to make (or modify) resources for a project. 
 
-## The problem we're solving
+Blueprints can generate code in any language and create almost any CodeCatalyst resource. They often generate common files, configurations, and workflows for a project type. Blueprints can, for example, set up a web application project that contains a CDK stack and CodeCatalyst workflows that auto-deploys into an aws account.
 
-Traditionally, teams use templates to get started in the 'right way'. However, projects created from traditional templates become outdated as soon as the template standards change, requiring tedious manual updates to all prior projects just to adopt the latest changes. In practice this makes templates useless for defining, enforcing, or evolving best practices.
+The Amazon Codecatalyst team publishes several official [blueprints](https://docs.aws.amazon.com/codecatalyst/latest/userguide/project-blueprints.html), but **Space administrators** or **Power users** in CodeCatalyst can make their own using the blueprint builder and blueprint components. As a blueprint author, you can add your custom blueprints to their space’s blueprints catalog in CodeCatalyst. Space members can then use the blueprints to create new CodeCatalyst projects or apply them to existing projects. For more information, [Working with custom blueprints in CodeCatalyst](https://docs.aws.amazon.com/codecatalyst/latest/userguide/custom-blueprints.html).
 
-Thats why we built blueprints. Blueprints make standards a living, evolving concept rather than a static or point-in-time reference. 
-Blueprints are living documents that can automatically (and safely) update all projects built from them as standards change over time. This means you can define and iterate on best practices in your blueprint, and then safely push those updates to all associated projects, creating multiple pull requests along the way. How does this work? [See blueprint resynthesis](todo-link)
+## Working with blueprints
 
-## What can be generated with a Blueprint?
+Traditionally, teams use templates to get started with the necessary tooling and requirements. However, projects created from traditional templates become outdated as soon as the template standards change, requiring manual updates to all prior projects to adopt the latest changes. In practice, this makes templates ineffective for defining, enforcing, or evolving best practices.
 
-Blueprints can generate code in any language and create almost any CodeCatalyst resource. Blueprints can, for example, set up a web application project that contains a CDK stack and CodeCatalyst workflows that auto-deploys into an aws account.
+Blueprints make standards a living, evolving concept rather than a static or point-in-time reference. Blueprints are living documents that can automatically and securely update all projects built from them as standards change over time. This means you can define and iterate on best practices in your blueprint, and then safely push those updates to all associated projects, creating multiple pull requests along the way. For more information, see [Working with lifecycle management as a blueprint author](https://docs.aws.amazon.com/codecatalyst/latest/userguide/lifecycle-management-dev.html) and [Resynthesis](https://docs.aws.amazon.com/codecatalyst/latest/userguide/custom-bp-concepts.html#resynthesis-concept).
 
-# What are Blueprints?
-Blueprints are bits of code published as NPM packages which are used to generate projects in codecatalyst. Blueprints can ask the user for input, then combine that with the blueprint's logic to output a project bundle, which Codecatalyst uses to make new resources. Blueprints often generate common files, configurations and workflows for a project 'type'.
+## Creating a custom blueprint
 
-# Blueprint Development
-Typically blueprint authors have a specific type of project in mind they’d like their blueprint to generate. In CodeCatalyst, authors use the 'blueprint builder' to create a new CodeCatalyst project which contains all the starter code for a new blueprint.
+As a blueprint author, you might have a specific type of project in mind that you would like their blueprint to generate. In CodeCatalyst, you can create a new CodeCatalyst project that contains all the starter code for a new blueprint. You must be a Space administrator or a Power user. For more information, see [Getting started with custom blueprints](https://docs.aws.amazon.com/codecatalyst/latest/userguide/getting-started-bp.html).
 
-## Creating a new blueprint
-Authors must be space administrators and have access to the 'bleuprint builder'. Currently this is restricted to AWS internal teams. Please reach out via internal slack at `#help-codecatalyst-blueprints`.
+## Developing a custom blueprint
 
-## Making some changes
-Authors can use the `blueprint-builder` to build a new blueprint. This generates a new project containing everything needed to get started with a blueprint. Please see the project `GETTING_STARTED.md` for details.
+The typical development flow for a custom blueprint is progressively making updates to the `blueprint.ts` class, running `yarn blueprint:synth` to see the output under `synth/` and then doing that again as the output gets closer to the project blueprint authors have in mind.
 
-Authors will typically use these commands to test their blueprint locally.
-```
-yarn blueprint:synth
-yarn blueprint:resynth
-```
-The typical development flow is progressively making updates to the `blueprint.ts` class, running `yarn blueprint:synth` to see the output under `synth/` and then doing that again as the output gets closer to they project they have in mind.
+You can test their blueprint locally using the following: `yarn blueprint: synth`. A blueprint is generated in the `synth/synth.[options-name]/proposed-bundle/` folder. For more information, see [Synthesis](https://docs.aws.amazon.com/codecatalyst/latest/userguide/custom-bp-concepts.html#synthesis-concept).
 
+If you're updating your custom blueprint, instead, run the following command to resynthesize your project:
+`yarn blueprint: resynth`. A blueprint is generated in the `synth/synth.[options-name]/proposed-bundle/` folder. For more information, see [Resynthesis](https://docs.aws.amazon.com/codecatalyst/latest/userguide/custom-bp-concepts.html#resynthesis-concept).
 
-In the process of development authors should use components to help them build blueprints quickly. Consult the other wiki pages (e.g., [[Component Environment|https://github.com/aws/caws-blueprints/wiki/Component-Environment]], [[Component Workflow |https://github.com/aws/caws-blueprints/wiki/Component-Workflow]], [[Component Repository|https://github.com/aws/caws-blueprints/wiki/Component-Repository]]) for a full API spec,
-these components can be found in the [[current codebase|https://github.com/aws/caws-blueprints/tree/main/packages/components]].
+In the process of development, you can use components to quickly build blueprints. You might also want to ask users for input. The blueprint wizard is able to dynamically generate itself form the blueprint’s `Options` interface found at the top of the `blueprint.ts` file. For example, adding a string field to the interface prompts the user for a text input filed, or adding an enum field creates a radio selection. You can utilize the user input to change how and what code should be generated. Corresponding entries must be added to the `defaults.json` file. For more information, see [Working with a wizard](https://docs.aws.amazon.com/codecatalyst/latest/userguide/wizard-bp.html), [Environment components](https://docs.aws.amazon.com/codecatalyst/latest/userguide/comp-env-bp.html), [Region components](https://docs.aws.amazon.com/codecatalyst/latest/userguide/region-comp-bp.html), [Repository and source code components](https://docs.aws.amazon.com/codecatalyst/latest/userguide/repository-comp-bp.html), [Workflow components](https://docs.aws.amazon.com/codecatalyst/latest/userguide/comp-workflow-bp.html), and [Workspace components](https://docs.aws.amazon.com/codecatalyst/latest/userguide/comp-workspace-bp.html).
 
+## Publishing a custom blueprint
 
-## Publishing a blueprint into codecatalyst
-Eventually, authors might want to test their blueprint fully end-to-end in the CodeCatalyst too. This can be done by publishing a `preview` version. Preview versions are only visible to the publishing space:
+After creating and developing a custom blueprint, you can fully test their blueprint end to end in CodeCatalyst by publishing a preview version. This allows you to view the blueprint as a user before adding the non-preview version to the catalog. The preview version allows you to publish without taking up an actual version. For more information, see [Viewing and publishing a preview version of a custom blueprint](https://docs.aws.amazon.com/codecatalyst/latest/userguide/develop-publish-bp.html#publish-preview-bp).
 
-You'll also need to grab `CAWS_COOKIE` and set in in your environment. Steps to get `CAWS_COOKIE`:
+## Custom blueprint concepts
 
-1. Navigate to the space you want to publish your blueprint to
-1. Open Developer Tools by right clicking the webpage and select 'Inspect'
-1. Navigate to Network tab
-1. Click 'Create Project' button -> Select any blueprint
-1. There will be multiple graphql calls show up in Network tab, go through their headers and look for `Cookie` field
-1. Copy only the value of `Cookie` field
-1. Paste the cookie into your terminal like so:
+### Preview bundles
 
-```
-export CAWS_COOKIE='code-aws-sso-session=blahblahblahblah'
-yarn blueprint:preview
-```
+Custom blueprints write out preview bundles as a result of a successful synthesis. A bundle includes folders to help blueprint authors determine where resources should be located. For example, under `src/`, there can be data that gets deployed as source code, or YAML representations of environments can be located under `environments`. As a blueprint author, you don’t need to know the format if they are using blueprint components — each component writes to the appropriate location in the bundle. The bundle is used by the CodeCatalyst deployment system to create and seed various CodeCatalyst resources from the blueprint. The bundle is also used by the preview flow to preview the generated code. For more information, see [Resynthesis](https://docs.aws.amazon.com/codecatalyst/latest/userguide/custom-bp-concepts.html#resynthesis-concept) and [Three-way merge](https://docs.aws.amazon.com/codecatalyst/latest/userguide/lifecycle-management-dev.html#three-way-merge-lm).
 
-## Asking for user input in the wizard
+### Synthesis
 
-Many times authors will want to ask users for some input. The wizard is smart enough to dynamically generate itself from the blueprint's `options`
-interface found at the top of the `blueprint.ts`. For example, adding a string field to this interface will prompt the user for a text input field.
-Adding a enum field will create a radio selection. See [[Wizard|https://github.com/aws/caws-blueprints/wiki/Wizard]]  for more information. Just remember to add a corresponding entry in the
-`defaults.json`.
+Synthesis is the process of generating a CodeCatalyst project bundle that represents the source code, configuration, and resources in a project. The bundle is then used by CodeCatalyst deployment API operations to deploy into a project. The process can be run locally while developing your custom blueprint to emulate project creation without having to create a project in CodeCatalyst. The following commands can be used to perform synthesis:
 
-Authors can (and should!) use this user input to change how and what code they generate.
-
-## What is a preview bundle?
-
-Blueprints write out 'preview bundles' as the result of a successful synthesis. A 'bundle' is really just folders to help code.aws determine which resources go where. For example,
-under `src/` you might find stuff that gets deployed as source code or under `environments` you might find yaml representations of environments.
-Authors generally don’t have to know this format if they are using blueprint components - each component will write to the proper place in the bundle.
-Under the hood, the bundle is used by the code.aws deployment system to create and seed various code.aws resources from the blueprint. This bundle is also used by the preview flow to "preview" the generated code.
-
-
-## Blueprint Synthesis
-Synthesis is the process of generating a CodeCatalyst project bundle that represents all the source code, configuration, and resources in a project. This bundle is then handed over to CodeCatalyst deployment APIs to deploy into a project.
-
-This process can be run locally while developing a blueprint to emulate project creation without actually having to create a project in codecatalyst.
 ```
 yarn blueprint:synth             # fast mode
 yarn blueprint:synth --cache     # wizard emulation mode
 ```
-For each option in the `wizard-options/`, Authors will see the blueprint execute itself by calling the main `blueprint.ts` class with that option merged on `defaults.json`. It’ll generate a new project bundle under the `synth/synth.<option-name>/proposed-bundle/` folder. Whatever ends up here is the project bundle that a blueprint generates given that set of options.
 
-## Blueprint Resynthesis
-Resynthesis is the process of rerunning blueprint synthesis with updated versions or options to propagate fixes and changes into existing projects. 
-- Blueprint authors can define custom merge strategies in the blueprint code. 
-- Blueprint authors define ownership boundaries in a `.ownership-file` file to specify which parts of the codebase a blueprint is allowed to update. The blueprint can propose updates to this file, but project developers ultimately control it. 
+The blueprint starts itself by calling the main `blueprint.ts` class with that option merged on `defaults.json`. A new project bundle is generated under the `synth/synth.[options-name]/proposed-bundle/` folder. The output includes the project bundle that a custom blueprint generates, given the options you set, including the partial options that you may have configured.
 
-Blueprint resynthesis happens in two phases. First, it synthesizes a new bundle with the latest blueprint version and options. Then, it synthesizes a bundle with the old blueprint version and options as the common ancestor. For each file in both bundles, it finds a matching glob and strategy in the `.ownership-file` file to generate a 'resolved' file for the output. If no match is found, it performs a three-way merge by default. The 'resolved' bundle is then sent to CodeCatalyst deployment APIs which create pull requests as needed.
+### Resnythesis
 
+Resynthesis is the process of regenerating a blueprint with different blueprint options or blueprint versions of existing projects. As a blueprint author, you can define custom merge strategies in the custom blueprint code. You can also define ownership boundaries in an .ownership-file to specify in which parts of the codebase a blueprint is permitted to be updated. While the custom blueprint can propose updates to the .ownership-file, project developers using the custom blueprint can determine ownership boundaries for their projects. You can run resynthesis locally, and test and update before publishing your custom blueprint. Use the following commands to perform resynthesis:
 
-Resynthesis can be run locally to allow blueprint authors to reason about and test updates locally before deploying them. 
 ```
 yarn blueprint:resynth             # fast mode
 yarn blueprint:resynth --cache     # wizard emulation mode
 ```
-For each option in the `wizard-options/`, Authors will see the blueprint execute resynthesis by calling the main `blueprint.ts` class with that option merged on `defaults.json`. It’ll generate several new project bundles under the `synth/resynth.<option-name>/` folder.
-```
-proposed-bundle - this is the output of a synthesis
-existing-bundle - this is the existing code in your project (stable after the first generation)
-ancestor-bundle - this is a common ancestor of proposed-bundle and existing-bundle
-resolved-bundle - this is the bundle that is used to open PRs into your project
-```
-The contents of the resolved bundle are used for opening PRs into projects.
 
-## What is Projen?
+The blueprint starts itself by calling the main `blueprint.ts` class with that option merged on `defaults.json`. A new project bundle is generated under the `synth/resynth.[options-name]/` folder. The output includes the project bundle that a custom blueprint generates, given the options you set, including the partial options that you may have configured.
 
-Projen is an open-source tool that blueprints use to keep themselves updated and all 'looking the same'. This tool allows us to keep blueprints
-updated at scale, even after they’ve been created. Projen owns the configuration for a project and for the most part, it shouldn't impact most
-authors from their day-to-day work. Occasionally, authors will need to run `yarn projen` to regenerate the configuration of their project, when they add dependencies
-or otherwise change options in the `projenrc.ts`. Projen is also the underlying generation tool for blueprints to synthesize projects.
-See [projen GitHub page](https://github.com/projen/projen) for more details.
+The following contents are created after the synthesis and resynthesis processes:
 
-## Communicating back to the user
-Many times authors will want to communicate back to users in a rich way that goes beyond validation messages. For example, if a combination of options might produce a blueprint that doesn't make a lot of sense. Blueprints support communicating error messages back to the users invoking the synthesis. The base blueprint implements `throwSynthesisError(...)` function that expects a well typed error message. You can invoke this in your blueprint like this:
 
-```
-//blueprint.ts
-this.throwSynthesisError({
-   name: BlueprintSynthesisErrorTypes.BlueprintSynthesisError,
-   message: 'hello from the blueprint! This is a custom error communicated to the user.'
-})
-```
+* **proposed-bundle** - The output of synthesis when it is run with new options for the target blueprint version.
+* **existing-bundle** - A mock of your existing project. If there's nothing in this folder, it's generated with the same output as the `proposed-bundle`.
+* **ancestor-bundle** - A mock of what your blueprint would generate when run with either a prior version, prior options, or a combination. If there's nothing in this folder, it's generated with the same output as the `proposed-bundle`.
+* **resolved-bundle** - The bundle is always regenerated and defaults to a three-way merge between the `proposed-bundle`, `existing-bundle`, and the `ancestor-bundle`. This bundle provides an emulation of what a resynthesis would output locally.
 
-This can be used to do complex validation via code.
+To learn more about blueprint output bundles, see [Three-way merging](https://docs.aws.amazon.com/codecatalyst/latest/userguide/lifecycle-management-dev.html#three-way-merge-lm).
+
+### Projen
+
+Projen is an open-source tool that custom blueprints use to keep themselves updated and consistent. Blueprints come as Projen packages because this framework provides you with the ability to build, bundle, and publish projects, and you can use the interface to manage a project's configurations and settings.
+
+You can use Projen to update blueprints at scale, even after they're created. The Projen tool is the underlying technology behind the blueprint synthesis that generates a project bundle. Projen owns the configuration for a project, and it shouldn't impact you as a blueprint author. You can run `yarn projen` to regenerate the configuration of your project after adding dependencies, or you can change options in the `projenrc.ts` file. Projen is also the underlying generation tool for custom blueprints to synthesize a project. For more information, see the [projen GitHub page](https://github.com/projen/projen). To learn more about working with Projen, see the [Projen documentation](http://projen.io/) and [How to simplify project setup with Projen](https://tidycloudaws.com/how-to-simplify-project-setup-with-projen/).
