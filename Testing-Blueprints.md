@@ -30,6 +30,6 @@ If you intentionally change your blueprint to produce a different output, then r
 yarn test: update
 ```
 
-Snapshots expect synthesized outputs to be constant between each run. If your blueprint generates files that vary, you must exclude those files from the snapshot testing. Update the `blueprintSnapshotConfiguration` object of your `ProjenBluerpint` input object to add the `snapshotGlobs` property. The `snapshotGlobs` property is an array of globs that determines which files are included or excluded from snapshotting. 
+Snapshots expect synthesized outputs to be constant between each run. If your blueprint generates files that vary, you must exclude those files from the snapshot testing. Update the `blueprintSnapshotConfiguration` object of your `ProjenBluerpint` input object to add the `snapshotGlobs` property. The `snapshotGlobs` property is an array of [globs](https://github.com/isaacs/node-glob#glob-primer) that determines which files are included or excluded from snapshotting. 
 
 **Note**: There is a default list of globs. If you specify your own list, you may need to explicitly bring back the default entries.
