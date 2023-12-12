@@ -336,6 +336,6 @@ this.throwSynthesisError({
 It can be used to perform complex validation with code.
 
 
-# Environment Selector
+# Environment selector
 
-The environment selector renders a selection panel for an AWS account connection. See [environments](https://github.com/aws/codecatalyst-blueprints/wiki/Component-Environment) for more information.
+The environment selector renders a selection panel for an AWS account connection. For more information, see [Environment components](https://github.com/aws/codecatalyst-blueprints/wiki/Component-Environment).
