@@ -254,17 +254,6 @@ The following TypeScript types are supported in the front-end wizard.
 }
 ```
 
-# Communicating to the user during synthesis
-
-As a blueprint author, you can communicate back to users beyond only validation messages. For example, a space member might view a combination of options that produces a blueprint that isn't clear. Custom blueprints supports the ability to communicate error messages back to users by invoking the synthesis. The base blueprint implements a throwSynthesisError(...) function that expects a clear error message. You can invoke the message by using the following:
-```
-//blueprint.ts
-this.throwSynthesisError({
-   name: BlueprintSynthesisErrorTypes.BlueprintSynthesisError,
-   message: 'hello from the blueprint! This is a custom error communicated to the user.'
-})
-```
-It can be used to perform complex validation with code.
 
 # Region Selector
 
@@ -332,6 +321,21 @@ export interface Options extends ParentOptions {
   region: Region<['*']>;
 }
 ```
+
+
+# Communicating to the user during synthesis
+
+As a blueprint author, you can communicate back to users beyond only validation messages. For example, a space member might view a combination of options that produces a blueprint that isn't clear. Custom blueprints supports the ability to communicate error messages back to users by invoking the synthesis. The base blueprint implements a throwSynthesisError(...) function that expects a clear error message. You can invoke the message by using the following:
+```
+//blueprint.ts
+this.throwSynthesisError({
+   name: BlueprintSynthesisErrorTypes.BlueprintSynthesisError,
+   message: 'hello from the blueprint! This is a custom error communicated to the user.'
+})
+```
+It can be used to perform complex validation with code.
+
+
 # Environment Selector
 
 The environment selector renders a selection panel for an AWS account connection. See [environments](https://github.com/aws/codecatalyst-blueprints/wiki/Component-Environment) for more information.
