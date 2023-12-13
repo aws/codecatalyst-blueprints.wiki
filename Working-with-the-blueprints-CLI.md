@@ -6,7 +6,7 @@ The image upload tool provides you with the ability to upload your own image to 
 
 1. Use the following command to install dependencies, including the blueprint CLI:
 ```
-yarn && yarn build`
+yarn && yarn build
 ```
 2. Use the following command to make sure the latest blueprint CLI version is installed: 
 ```
