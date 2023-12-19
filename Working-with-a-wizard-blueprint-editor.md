@@ -77,7 +77,6 @@ environment: EnvironmentDefinition<{
 - **Requires** - `@validationRegex` or other errors to review usage.
 - **Usage** - Display validation message on `@validation*` failure.
 - **Example** - `@validationMessage Must contain only upper and lowercase letters, numbers, and underscores`.
-- **Recommendation** - Use with `@validationMessage`. Validation message is empty by default.
 
 ## @collapsed _boolean (optional)_
 
