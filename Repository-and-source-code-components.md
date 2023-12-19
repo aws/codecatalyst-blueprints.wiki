@@ -1,18 +1,14 @@
-```
-import {...} from '@caws-blueprint-component/caws-source-repositories'
-```
-# Repository & Source Code Component
-
-
-A repository is used by codecatalyst to store some code. It takes a name as input. Most components are stored in a repository, such as source code files, workflows, as well as other components such as MDE workspaces. The source-repository component also exports components used for managing files and static assets.
-
+A repository is used by Amazon CodeCatalyst to store code. The repository takes a name as an input. Most components are stored in a repository, such as source code files, workflows, and other components like MDE Workspaces. The source repository component also exports components used for managing files and static assets. Repositories have name constraints. For more information, see [Source repositories in CodeCatalyst](http://nadpat-clouddesk.aka.corp.amazon.com/caws-docs/build/CAWSDocs/CAWSDocs-1.0/AL2_x86_64/DEV.STD.PTHREAD/build/server-root/codecatalyst/latest/userguide/source.html).
 ```
 const repository = new SourceRepository(this, {
   title: 'my-new-repository-title',
 });
 ```
+In your `blueprint.ts`, file, add the following:
 
-Repositories have naming constraints [see full documentation](https://alpha.www.docs.aws.a2z.com/quokka/latest/userguide/source.html) maintained by the source team.
+```
+import {...} from '@caws-blueprint-component/caws-source-repositories'
+```
 
 ## Adding a file
 
