@@ -1,3 +1,6 @@
+The custom blueprint wizard is dynamically generated from the `Options` interface exposed through the wizard. Blueprints support generating user-interface (UI) components from exposed types.
+
+In your blueprint.ts file, add the following:
 ```
 import {...} from '@caws-blueprint-component/caws-environments'
 ```
