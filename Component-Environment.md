@@ -5,13 +5,9 @@ In your blueprint.ts file, add the following:
 import {...} from '@caws-blueprint-component/caws-environments'
 ```
 
-The environment component can be found [here](https://github.com/aws/caws-blueprints/tree/main/packages/components/caws-environments).
+## Creating development environments
 
-The blueprint wizard is dynamically generated from the `Options` interface exposed through the [[wizard|https://github.com/aws/caws-blueprints/wiki/Wizard]]. Blueprints supports generating UI components
-from exposed types.
-
-### Example 1: Creating development environments
-
+The following example code shows how to deploy your application to the cloud:
 ```
 export interface Options extends ParentOptions {
     ...
@@ -22,16 +18,9 @@ export interface Options extends ParentOptions {
     }>;
 }
 ```
+The interface generates a UI component that asks for a new environment (`myNewEnvironment`) with a single account connection (`thisIsMyFirstAccountConnection`). A role on the account connection (`thisIsARole`) is also generated with `['lambda', 's3', 'dynamo']` as the minimum required role capabilities. Not all users have account connections, so you should check for the case where a user doesn't connect an account or doesn't connect an account with a role. Roles can also be annotated with `@inlinePolicies`. For more information, see [@inlinePolicy ./path/to/policy/file.json](http://nadpat-clouddesk.aka.corp.amazon.com/caws-docs/build/CAWSDocs/CAWSDocs-1.0/AL2_x86_64/DEV.STD.PTHREAD/build/server-root/codecatalyst/latest/userguide/wizard-bp.html#inline-policy-tag).
 
-This allows authors to deploy their applications to the cloud.
-
-The above interface will generate a UI component that asks for a new Environment `myNewEnvironment` with a single account connection `thisIsMyFirstAccountConnection` and a role on that account connection `thisIsARole` with `['lambda', 's3', 'dynamo']` as the minimum required role capabilities. Since not all users will have account connections, it is important to check for the case where a user does not connect an account, and does not connect an account with a role either. This is reflected accurately in the type definition.
-
-Roles can also be annotated with `@inlinePolicies` per [the documentation here](https://github.com/aws/caws-blueprints/wiki/Wizard#inlinepolicy-pathtopolicyfilejson).
-
-
-The environment component requires a `name` and an `environmentType`. The minimal required default shape looks like this:
-
+The environment component requires a name and `environmentType`. The following code is the minimum required default shape:
 ```
 {
   ...
@@ -41,11 +30,11 @@ The environment component requires a `name` and an `environmentType`. The minima
   },
 }
 ```
-
 The UI component will then prompt the user for various fields and as they fill in those fields the blueprint will get a fully expanded shape. It is sometimes helpful to include the full 'mock' (see the below examples) in the `defaults.json` for testing and development purposes.
 
-### Example 2: A simple mock interface
+## Mock interface examples
 
+### Simple mock interface
 ```
 {
     ...
@@ -69,7 +58,7 @@ The UI component will then prompt the user for various fields and as they fill i
 }
 ```
 
-### Example 3: A more complicated mock interface
+### Complex mock interface
 
 ```
 export interface Options extends ParentOptions {
@@ -116,7 +105,7 @@ export interface Options extends ParentOptions {
 }
 ```
 
-### Example 4: A complete mock interface
+### Complete mock interface
 
 ```
 {
