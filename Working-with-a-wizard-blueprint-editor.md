@@ -265,7 +265,7 @@ JSDOC tags can be added to each field in the Options interface to customize how 
     * Example: @placeholder Choose AWS Region
 
 
-To use, import the region type from the base blueprint in your `blueprint.ts` file:
+In your `blueprint.ts` file, add the following:
 ```
 import { Region } from '@caws-blueprint/blueprints.blueprint';
 ```
