@@ -1,9 +1,11 @@
+A workflow is used by Amazon CodeCatalyst projects to run actions based on triggers. For more information, see [Workflow definition reference](http://nadpat-clouddesk.aka.corp.amazon.com/caws-docs/build/CAWSDocs/CAWSDocs-1.0/AL2_x86_64/DEV.STD.PTHREAD/build/server-root/codecatalyst/latest/userguide/workflow-reference.html).
+
+In your blueprint.ts file, add the following:
 ```
 import {...} from '@caws-blueprint-component/caws-workflows'
 ```
-The workflow component can be found [here](https://github.com/aws/caws-blueprints/tree/main/packages/components/caws-workflows).
 
-## What is a workflow component?
+## Workflow components examples
 
 A workflow is used by code.aws projects to execute some actions based off triggers. The blueprints team exposes some helpful
 workflows components that are meant to help in building and putting together workflow yaml files. Full
