@@ -1,4 +1,4 @@
-A workflow is used by Amazon CodeCatalyst projects to run actions based on triggers. For more information, see [Workflow definition reference](http://nadpat-clouddesk.aka.corp.amazon.com/caws-docs/build/CAWSDocs/CAWSDocs-1.0/AL2_x86_64/DEV.STD.PTHREAD/build/server-root/codecatalyst/latest/userguide/workflow-reference.html).
+A workflow is used by Amazon CodeCatalyst projects to run actions based on triggers. You can use workflow components to build and put together workflow YAML files. For more information, see the [workflows schema reference](https://w.amazon.com/bin/view/CAWS/Workflows/WorkflowSchemaReference_1_0) and [Workflow definition reference](http://nadpat-clouddesk.aka.corp.amazon.com/caws-docs/build/CAWSDocs/CAWSDocs-1.0/AL2_x86_64/DEV.STD.PTHREAD/build/server-root/codecatalyst/latest/userguide/workflow-reference.html). 
 
 In your blueprint.ts file, add the following:
 ```
@@ -7,17 +7,9 @@ import {...} from '@caws-blueprint-component/caws-workflows'
 
 ## Workflow components examples
 
-A workflow is used by code.aws projects to execute some actions based off triggers. The blueprints team exposes some helpful
-workflows components that are meant to help in building and putting together workflow yaml files. Full
-[workflow schema documentation](https://w.amazon.com/bin/view/CAWS/Workflows/WorkflowSchemaReference_1_0) is provided by the workflow team. See [public documentation](https://alpha.www.docs.aws.a2z.com/quokka/latest/userguide/workflow-reference.html) for general use.
+### WorkflowBuilder component
 
-```
-import { WorkflowBuilder, Workflow } from '@caws-blueprint-component/caws-workflows'
-```
-
-### Example 1: WorkflowBuilder component
-
-This is a class that helps build a workflow definition. This can then be given over to a workflow component for rendering in a repository.
+You can use a class to build a Workflow definition. The definition can be given to a workflow component for rendering in a repository.
 
 ```
 import { WorkflowBuilder } from '@caws-blueprint-component/caws-workflows'
@@ -59,9 +51,9 @@ workflowBuilder.addBuildAction({
 });
 ```
 
-### Example 2: Workflow projen component
+### Workflow Projen component
 
-This is a projen component that writes a workflow yaml to a repository.
+The following is a Projen component that writes a workflow YAML to a repository:
 
 ```
 import { Workflow } from '@caws-blueprint-component/caws-workflows'
@@ -82,7 +74,7 @@ new Workflow(blueprint, repo, {... some object ...});
 
 ## Connecting to an environment
 
-Many workflows need to run in an AWS account connection. Workflows deal with this by allowing actions to connect to environments, with account and role name specifications.
+Many workflows need to run in an AWS account connection. Workflows handle this by allowing actions to connect to environments with account and role name specifications.
 
 ```
 import { convertToWorkflowEnvironment } from '@caws-blueprint-component/caws-workflows'
