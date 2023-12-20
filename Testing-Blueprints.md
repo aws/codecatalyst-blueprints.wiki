@@ -4,7 +4,7 @@ Generated snapshot tests across multiple configurations of your blueprint are su
 
 Blueprints support [snapshot testing](https://jestjs.io/docs/snapshot-testing) on configurations provided by you as a blueprint author. The configurations are partial overrides that are merged on top of the `defaults.json` file at the root of a blueprint. When snapshot testing is enabled and configured, the build and test process synthesizes the given configurations and verifies that the synthesized outputs haven’t changed from the reference snapshot.
 
-To enable:
+To enable snapshot testing:
 
 1. In the `.projenrc.ts` file, updaet the input object to `ProjenBlueprint` with the files you want to snapshot. For example:
 ```
