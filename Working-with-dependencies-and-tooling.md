@@ -1,4 +1,4 @@
-## Adding Dependencies
+## Adding dependencies
 
 As a blueprint author, you might need to add packages to your blueprint, such as `@amazon-codecatalyst/blueprint-component.environments`. You need to update the `projen.ts` file with that package, and then regenerate the configuration of your project with [Projen](https://github.com/projen/projen). Projen acts as the project model for each blueprint codebase, which provides the ability to push backwards-compatible tooling updates by changing the way that the model renders configuration files. The `package.json` file is a file that is partially owned by the Projen model. Projen acknowledges dependency versions included in the package.json file, but other options need to originate from the model.
 
