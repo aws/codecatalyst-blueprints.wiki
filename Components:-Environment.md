@@ -2,7 +2,7 @@ The custom blueprint wizard is dynamically generated from the `Options` interfac
 
 In your blueprint.ts file, add the following:
 ```
-import {...} from '@caws-blueprint-component/caws-environments'
+import {...} from '@amazon-codecatalyst/blueprint-component.environments'
 ```
 
 ## Creating development environments
