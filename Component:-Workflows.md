@@ -2,7 +2,7 @@ A workflow is used by Amazon CodeCatalyst projects to run actions based on trigg
 
 In your blueprint.ts file, add the following:
 ```
-import {...} from '@caws-blueprint-component/caws-workflows'
+import {...} from '@amazon-codecatalyst/blueprint-component.workflows'
 ```
 
 ## Workflow components examples
@@ -12,7 +12,7 @@ import {...} from '@caws-blueprint-component/caws-workflows'
 You can use a class to build a Workflow definition. The definition can be given to a workflow component for rendering in a repository.
 
 ```
-import { WorkflowBuilder } from '@caws-blueprint-component/caws-workflows'
+import { WorkflowBuilder } from '@amazon-codecatalyst/blueprint-component.workflows'
 
 const workflowBuilder = new WorkflowBuilder({} as Blueprint, {
   Name: 'my_workflow',
