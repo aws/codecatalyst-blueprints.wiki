@@ -1,6 +1,6 @@
 # Blueprints in Amazon CodeCatalyst
 
-Blueprints are used to generate (and re-generate!) projects in Amazon CodeCatalyst. A blueprint takes user input options, combines the input options with the blueprint's logic to output a project bundle, which Codecatalyst uses to make (or modify) resources in a project. Blueprints are themselves code which write code!
+Blueprints are used to generate (and regenerate) projects in Amazon CodeCatalyst. A blueprint takes user input options, combines the input options with the blueprint's logic to output a project bundle, which Codecatalyst uses to make (or modify) resources in a project. Blueprints are themselves code which write code.
 
 Blueprints can generate code in any language and create almost any CodeCatalyst resource. They often generate common files, configurations, and workflows for a project type. Blueprints can, for example, set up a web application project that contains a CDK stack and CodeCatalyst workflows that auto-deploys into an aws account.
 
