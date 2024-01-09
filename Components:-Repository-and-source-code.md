@@ -7,7 +7,7 @@ const repository = new SourceRepository(this, {
 In your `blueprint.ts`, file, add the following:
 
 ```
-import {...} from '@caws-blueprint-component/caws-source-repositories'
+import {...} from '@amazon-codecatalyst/blueprint-component.source-repositories'
 ```
 
 ## Adding a file
