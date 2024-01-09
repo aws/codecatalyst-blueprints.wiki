@@ -2,7 +2,7 @@
 import {...} from '@amazon-codecatalyst/blueprint-component.dev-environments'
 ```
 
-# Managed Development Environment Workspace Component
+## Manage development environment workspace component
 
 MDE (managed development environments) are used to create and stand up MDE workspaces in codecatalyst. This component generates a 
 [devfile.yaml](https://redhat-developer.github.io/devfile/). These can be used to define and bootstrap a cloud developer workspace.
