@@ -166,6 +166,18 @@ accountConnection: AccountConnection<{
 forceDeafultExample: any;
 ```
 
+## @requires blueprintName
+- **Requires** - Annotates the Options interface
+- **Usage** - Warns user to apply specified `blueprintName` to project as a requirement for the current blueprint.
+- **Example** - `@requires '@amazon-codecatalyst/blueprints.blueprint-builder'`
+
+```
+/*
+ * @requires '@amazon-codecatalyst/blueprints.blueprint-builder'
+ */
+export interface Options extends ParentOptions {
+...
+```
 
 # Supported TypeScript types
 
