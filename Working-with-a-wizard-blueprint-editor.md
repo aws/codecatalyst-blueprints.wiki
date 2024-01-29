@@ -248,9 +248,64 @@ The following TypeScript types are supported in the front-end wizard.
          nestedString: string;
          nestedNumber: number;
      }
+     ...
 }
 ```
 
+## Tuple
+- **Requires** - Option to be of type `Tuple`.
+- **Usage** - Generate a key value pair input.
+- **Supported types**: Array of 2 types (`string` or `number`)
+- **Example** - `tuple: Tuple[string, string]>`
+
+```
+{
+    tuple: Tuple[string, string]>;
+    ...
+}
+```
+
+## Tuple list
+- **Requires** - Option to be an array of type `Tuple`.
+- **Usage** - Generate a tuple list input.
+- **Supported types**: Array of 2 types (`string` or `number`)
+- **Example** - `tupleList: Tuple[string, string]>[]`
+
+```
+{
+  tupleList: Tuple[string, string]>[];
+  ...
+}
+```
+
+## Selector
+- **Requires** - Option to be of type `Selector`.
+- **Usage** - Generate a dropdown of source repositories or blueprints applied to a project. 
+- **Supported types**: `SourceRepository`, `BlueprintInstantiation`, `SourceRepository | string`
+- **Example** - `sourceRepo: Selector<SourceRepository>`
+
+```
+{
+    sourceRepo: Selector<SourceRepository>;
+    sourceRepoOrAdd: Selector<SourceRepository | string>;
+    blueprintInstantiation: Selector<BlueprintInstantiation>;
+  ...
+}
+```
+
+
+## Multiselect
+- **Requires** - Option to be of type `MultiSelect`.
+- **Usage** - Generate a multiselect input. 
+- **Supported types**: `string`, `number`, `SourceRepository`, `BlueprintInstantiation`
+- **Example** - `multiselect: MultiSelect['A' | 'B' | 'C' | 'D' | 'E']>`
+
+```
+{
+  multiselect: MultiSelect['A' | 'B' | 'C' | 'D' | 'E']>;
+  ...
+}
+```
 
 # Region Selector
 
