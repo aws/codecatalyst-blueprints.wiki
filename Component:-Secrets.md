@@ -46,7 +46,7 @@ This example blueprint creates two secrets and references them in a workflow def
 ```
 export interface Options extends ParentOptions {
     ...
-/*
+/**
 *
 * @validationRegex /^\w+$/
 */
