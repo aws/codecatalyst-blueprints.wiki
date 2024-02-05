@@ -46,19 +46,20 @@ This example blueprint creates two secrets and references them in a workflow def
 ```
 export interface Options extends ParentOptions {
     ...
-  username: SecretDefinition;
+/*
+*
+* @validationRegex /^\w+$/
+*/
+  username: string;
+
+
   password: SecretDefinition;
 }
 
 
-function getSecretReference(secretDef: SecretDefinition) {
-  return '${Secrets.' + secretDef.name + '}';
-}
-
 export class Blueprint extends ParentBlueprint {
   constructor(options_: Options) {
-    new Secret(this, options_.username);
-    new Secret(this, options_.password);
+    const password = new Secret(this, options_.password);
 
     const workflowBuilder = new WorkflowBuilder(this, {
       Name: 'my_workflow',
@@ -74,7 +75,7 @@ export class Blueprint extends ParentBlueprint {
         Artifacts: [{ Name: 'download', Files: ['file1'] }],
       },
       steps: [
-        `curl -u ${getSecretReference(options_.username)}:${getSecretReference(options_.password)} https://example.com`,
+        `curl -u ${options_.username}:${password.reference} https://example.com`,
       ],
     });
 
