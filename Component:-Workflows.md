@@ -1,4 +1,4 @@
-A workflow is used by Amazon CodeCatalyst projects to run actions based on triggers. You can use workflow components to build and put together workflow YAML files. For more information, see the [workflows schema reference](https://w.amazon.com/bin/view/CAWS/Workflows/WorkflowSchemaReference_1_0) and [Workflow definition reference](http://nadpat-clouddesk.aka.corp.amazon.com/caws-docs/build/CAWSDocs/CAWSDocs-1.0/AL2_x86_64/DEV.STD.PTHREAD/build/server-root/codecatalyst/latest/userguide/workflow-reference.html). 
+A workflow is used by Amazon CodeCatalyst projects to run actions based on triggers. You can use workflow components to build and put together workflow YAML files. For more information, see the [Workflow definition reference](https://docs.aws.amazon.com/codecatalyst/latest/userguide/workflow-reference.html). 
 
 In your blueprint.ts file, add the following:
 ```
