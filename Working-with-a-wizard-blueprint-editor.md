@@ -390,6 +390,9 @@ export interface Options extends ParentOptions {
 
 The environment selector renders a selection panel for an AWS account connection. For more information, see [Environment components](https://github.com/aws/codecatalyst-blueprints/wiki/Components:-Environment).
 
+# Secret definition
+
+The secret definition renders an input for a secret that can be referenced in a workflow. For more information, see [Secret component](https://github.com/aws/codecatalyst-blueprints/wiki/Component:-Secrets).
 
 # Communicating to the user during synthesis
 
