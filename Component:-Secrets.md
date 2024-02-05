@@ -1,14 +1,12 @@
 Secrets are used in CodeCatalyst to store sensitive data that can be referenced in [workflows](https://github.com/aws/codecatalyst-blueprints/wiki/Component:-Workflows). With CodeCatalyst, you can protect these values by adding a secret to
-your project, and then referencing the secret in your workflow definition file.
+your project, and then referencing the secret in your [workflow definition file](https://docs.aws.amazon.com/codecatalyst/latest/userguide/workflow-reference.html).
 
 ```
 import { Secret, SecretDefinition } from '@amazon-codecatalyst/blueprint-component.secrets'
 ```
 
 ## Secrets component examples
-
-Secrets are used to store sensitive data that can be referenced in workflows. With CodeCatalyst, you can protect these values by adding a secret to
-your project, and then referencing the secret in your [workflow definition file](https://docs.aws.amazon.com/codecatalyst/latest/userguide/workflow-reference.html).
+ 
 
 ### Example: Creating a secret
 
