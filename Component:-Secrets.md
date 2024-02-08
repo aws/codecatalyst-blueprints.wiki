@@ -43,7 +43,7 @@ The UI component will prompt the user to enter in a secret value and optional de
 
 ### Example: Referencing a secret in a workflow
 
-This example blueprint creates two secrets and references them in a workflow definition. For more info, see [Referencing a secret in a workflow](https://docs.aws.amazon.com/codecatalyst/latest/userguide/workflows-secrets.html#workflows-using-secrets.using-identifier).
+This example blueprint creates a secret and a workflow that references the secret value. For more info, see [Referencing a secret in a workflow](https://docs.aws.amazon.com/codecatalyst/latest/userguide/workflows-secrets.html#workflows-using-secrets.using-identifier).
 
 
 ```
