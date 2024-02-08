@@ -48,15 +48,19 @@ This example blueprint creates two secrets and references them in a workflow def
 
 ```
 export interface Options extends ParentOptions {
-    ...
-/**
-*
-* @validationRegex /^\w+$/
-*/
-  username: string;
+     /**
+     * @validationRegex /^[-\w^&'@{}[\],$=!#().%+~ ]+$/
+     */
+     fileName: string;
 
 
-  password: SecretDefinition;
+     /**
+     * @validationRegex /^\w+$/
+     */
+     username: string;
+
+
+     password: SecretDefinition;
 }
 
 
@@ -75,10 +79,10 @@ export class Blueprint extends ParentBlueprint {
         Sources: ['WorkflowSource'],
       },
       output: {
-        Artifacts: [{ Name: 'download', Files: ['file1'] }],
+        Artifacts: [{ Name: 'download', Files: [options_.fileName] }],
       },
       steps: [
-        `curl -u ${options_.username}:${password.reference} https://example.com`,
+        `curl -u ${options_.username}:${password.reference} -o ${options_.fileName} https://example.com`,
       ],
     });
 
