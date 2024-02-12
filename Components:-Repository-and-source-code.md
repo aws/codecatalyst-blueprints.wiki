@@ -89,8 +89,8 @@ const repository = new SourceRepository(this, { title: 'myRepo' });
 The following example shows how to add files and workflows to an existing repository:
 
 ```
-import { SourceFile } from '@caws-blueprint-component/caws-source-repositories';
-import { Workflow } from '@caws-blueprint-component/caws-workflows';
+import { SourceFile } from '@amazon-codecatalyst/codecatalyst-source-repositories';
+import { Workflow } from '@amazon-codecatalyst/codecatalyst-workflows';
 ...
 new SourceFile(repository, 'README.md', 'This is the content of my readme');
 new Workflow(this, repository, {/**...workflowDefinition...**/});
