@@ -10,7 +10,9 @@ import { Secret, SecretDefinition } from '@amazon-codecatalyst/blueprint-compone
 ## Secrets component examples
  
 
-### Example: Creating a secret
+### Creating a secret
+
+The following example creates a UI component that prompts the user to enter a secret value and optional description:
 
 ```
 export interface Options extends ParentOptions {
@@ -26,7 +28,7 @@ export class Blueprint extends ParentBlueprint {
 
 ```
 
-The minimal required default shape looks like:
+The secret component requires a `name`. The following code is the minimum required default shape:
 
 ```
 {
@@ -38,13 +40,9 @@ The minimal required default shape looks like:
 }
 ```
 
-The UI component will prompt the user to enter in a secret value and optional description.
+### Referencing a secret in a workflow
 
-
-### Example: Referencing a secret in a workflow
-
-This example blueprint creates a secret and a workflow that references the secret value. For more info, see [Referencing a secret in a workflow](https://docs.aws.amazon.com/codecatalyst/latest/userguide/workflows-secrets.html#workflows-using-secrets.using-identifier).
-
+The following example blueprint creates a secret and a workflow that references the secret value. For more information, see [Referencing a secret in a workflow](https://docs.aws.amazon.com/codecatalyst/latest/userguide/workflows-secrets.html#workflows-using-secrets.using-identifier).
 
 ```
 export interface Options extends ParentOptions {
@@ -96,7 +94,4 @@ export class Blueprint extends ParentBlueprint {
 
 ```
 
-
-
-For more info on using Secrets in CodeCatalyst, See
-[Working with secrets](https://docs.aws.amazon.com/codecatalyst/latest/userguide/workflows-secrets.html).
+To learn more about using secrets in CodeCatalyst, see [Working with secrets](https://docs.aws.amazon.com/codecatalyst/latest/userguide/workflows-secrets.html).
