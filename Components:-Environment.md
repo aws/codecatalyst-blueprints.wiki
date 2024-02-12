@@ -7,7 +7,7 @@ import {...} from '@amazon-codecatalyst/blueprint-component.environments'
 
 ## Creating development environments
 
-The following example code shows how to deploy your application to the cloud:
+The following example shows how to deploy your application to the cloud:
 ```
 export interface Options extends ParentOptions {
     ...
