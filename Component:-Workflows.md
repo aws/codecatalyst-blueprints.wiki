@@ -53,7 +53,7 @@ workflowBuilder.addBuildAction({
 
 ### Workflow Projen component
 
-The following is a Projen component that writes a workflow YAML to a repository:
+The following examples shows how a Projen component can be used to write a workflow YAML to a repository:
 
 ```
 import { Workflow } from '@caws-blueprint-component/caws-workflows'
