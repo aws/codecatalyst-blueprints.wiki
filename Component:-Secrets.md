@@ -42,7 +42,7 @@ The secret component requires a `name`. The following code is the minimum requir
 
 ### Referencing a secret in a workflow
 
-The following example blueprint creates a secret and a workflow that references the secret value. For more information, see [Referencing a secret in a workflow](https://docs.aws.amazon.com/codecatalyst/latest/userguide/workflows-secrets.html#workflows-using-secrets.using-identifier).
+The following example creates a secret and a workflow that references the secret value. For more information, see [Referencing a secret in a workflow](https://docs.aws.amazon.com/codecatalyst/latest/userguide/workflows-secrets.html#workflows-using-secrets.using-identifier).
 
 ```
 export interface Options extends ParentOptions {
