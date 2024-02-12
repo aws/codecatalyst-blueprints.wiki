@@ -12,21 +12,17 @@ import {...} from '@amazon-codecatalyst/blueprint-component.source-repositories'
 
 ## Adding a file
 
-We can write some text file to a repository with the `SourceFile` construct. This operation is one of the most common use cases and takes a
-repository, a filepath, and some text contents. If the file path doesn't exist within a repository, this component will create all the needed folders
-too!
+You can write a text file to a repository with the `SourceFile` construct. The operation is one of the most common use cases and takes a repository, a filepath, and text contents. If the file path doesn't exist within a repository, the component creates all the required folders.
 
 ```
 new SourceFile(repository, `path/to/my/file/in/repo/file.txt`, 'my file contents');
 ```
 
-> Note: all the file constructs are last-write-wins. If you write two files to the same location within the same repository, the last execution will
-> overwrite whatever is there. You can use this feature to "layer" generated code, and its especially useful when extending over the code blueprints
-> may have generated.
+**Note**: If you write two files to the same location within the same repository, the most recent implementation overwrites the previous one. You can use the feature to layer generated code, and it's especially useful for extending over the code that the custom blueprints may have generated.
 
 ## Adding a generic file
 
-Sometimes we want to write arbitrary bits to our repository. We can read from a buffer and use the `File` construct.
+You can write arbitrary bits to your repository. You can read from a buffer and use the `File` construct.
 
 ```
 new File(repository, `path/to/my/file/in/repo/file.img`, new Buffer(...));
@@ -36,9 +32,7 @@ new File(repository, `path/to/my/file/in/repo/new-img.img`, new StaticAsset('pat
 
 ## Copying files
 
-The easiest way to get started with some generated code is to copy-paste some starter code and then generate more code on top of that base. For this
-we can place our code inside the `static-assets` directory and then target that code with the `StaticAsset` construct. The pathing in this case will
-always start at the root of the `static-assets` directory.
+You can get started with generated code by copying and pasting starter code and then generating more code on top of that base. Place the code inside the `static-assets` directory, and then target that code with the `StaticAsset` construct. The path in this case always begins at the root of the `static-assets` directory.
 
 ```
 const starterCode = new StaticAsset('path/to/file/file.txt')
@@ -49,8 +43,9 @@ const starterCodePath = new StaticAsset('path/to/image/hello.png').path()
 // starterCodePath is equal to 'path/to/image/hello.png'
 ```
 
-A subclass of `StaticAsset` is `SubstitionAsset`. This functions exactly the same way but allows us to run a mustache subsitition over the file
-instead.
+A subclass of `StaticAsset` is `SubstitutionAsset`. The subclass functions exactly the same, but instead you can run a mustache substitution over the file instead. It can be useful for performing copy-and-style generation.
+
+**Note**: Running a substitute over files that aren't text-interpretable can produce errors.
 
 ```
 const starterCodeText = new SubstitionAsset('path/to/file/file.txt').subsitite({
@@ -59,10 +54,7 @@ const starterCodeText = new SubstitionAsset('path/to/file/file.txt').subsitite({
 })
 ```
 
-This can be really useful for doing copy-and-replace style generation. Note: running subsitite over files that aren't text interpretable is usually
-going to produce errors.
-
-## Targetting multiple files
+## Targeting multiple files
 
 Static Assets support glob targetting through a static function on `StaticAsset` and its subclasses called `findAll(...)`, this will return a list of
 static assets preloaded with their paths, contents, and more. We can chain this with `File` constructions to copy-paste everything in the
