@@ -13,7 +13,7 @@ import { Issue } from '@amazon-codecatalyst/blueprint-component.issues';
 ...
 new Issue(this, 'myFirstIssue', {
   title: 'myFirstIssue',
-  content: 'this is an example issue',
+  content: 'This is an example issue.',
 });
 ```
 
@@ -25,10 +25,10 @@ const repo = new SourceRepository
 const blueprint = this;
 const workflowDef = workflowBuilder.getDefinition()
 
-// creates a workflow.yaml at .aws/workflows/${workflowDef.name}.yaml
+// Creates a workflow.yaml at .aws/workflows/${workflowDef.name}.yaml
 new Workflow(blueprint, repo, workflowDef);
 
-// can also pass in any object and have it rendered as a yaml. This is unsafe and may not produce a valid workflow
+// Can also pass in any object and have it rendered as a YAML. This is unsafe and may not produce a valid workflow
 new Workflow(blueprint, repo, {... some object ...});
 ```
 ### Creating a low-priority issue with labels
@@ -37,7 +37,7 @@ import { Issue } from '@amazon-codecatalyst/blueprint-component.issues';
 ...
 new Issue(this, 'myThirdIssue', {
   title: 'myThirdIssue',
-  content: 'this is an example of a low priority issue with a label',
+  content: 'This is an example of a low priority issue with a label.',
   priority: 'LOW',
   labels: ['exampleLabel'],
 });
