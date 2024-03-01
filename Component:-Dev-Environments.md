@@ -4,7 +4,6 @@ Managed development environments (MDE) are used to create and stand up MDE Works
 new Workspace(this, repository, SampleWorkspaces.default);
 ```
 
-**To import Amazon CodeCatalyst blueprints workspaces components**
 In your blueprint.ts file, add the following:
 ```
 import {...} from '@amazon-codecatalyst/blueprint-component.dev-environments'
