@@ -179,6 +179,20 @@ export interface Options extends ParentOptions {
 ...
 ```
 
+## @filter regex
+- **Requires** - Annotates the Selector or MultiSelect interface
+- **Usage** - Filters dropdown in wizard to options matching the specified regex
+- **Example** - `@filter /blueprintPackageName/`
+```
+ /**
+     * @filter /myPackageName/
+     */
+    blueprintInstantiation?: Selector<BlueprintInstantiation>;
+...
+```
+
+
+
 # Supported TypeScript types
 
 The following TypeScript types are supported in the front-end wizard.
