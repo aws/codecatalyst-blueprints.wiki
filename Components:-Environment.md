@@ -32,6 +32,43 @@ The environment component requires a name and `environmentType`. The following c
 ```
 The UI component will then prompt the user for various fields and as they fill in those fields the blueprint will get a fully expanded shape. It is sometimes helpful to include the full 'mock' (see the below examples) in the `defaults.json` for testing and development purposes.
 
+## List of Environments
+
+Specifying an array of type `EnvironmentDefinition` will generate a list of Environments in the wizard UI.
+
+Example:
+```
+export interface Options extends ParentOptions {
+    ...
+   /**
+     @showName readOnly
+   */
+    myEnvironments:  EnvironmentDefinition<{
+        thisIsMyFirstAccountConnection: AccountConnection<{
+            thisIsARole: Role<['lambda', 's3', 'dynamo']>;
+        }>;
+    }>[];
+
+}
+```
+
+Example defaults for environment list:
+```
+{
+  ...
+  "myEnvironments": [
+  {
+    "name": "myProductionEnvironment",
+    "environmentType": "PRODUCTION"
+  },
+  {
+    "name": "myDevelopmentEnvironment",
+    "environmentType": "DEVELOPMENT"
+  },
+  ]
+}
+```
+
 ## Mock interface examples
 
 ### Simple mock interface
