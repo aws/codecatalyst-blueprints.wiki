@@ -129,16 +129,19 @@ buttonExample: boolean;
 ## @showName _boolean (optional)_
 
 - **Requires** - N/A
-- **Usage** - Can only be used on an account connection type. Shows hidden name input. Defaults to `default_environment`.
+- **Usage** - Can only be used on an EnvironmentDefinition type. Shows hidden name input. Defaults to `default_environment`.
 - **Example** - 
 ```
 /**
   * @showName true
   */
-accountConnection: AccountConnection<{
+environment: EnvironmentDefinition<{
     ...
 }>;
 ```
+
+To show the environment name in a read only state, use `@showName readOnly`.
+
 
 ## @showEnvironmentType _boolean (optional)_
 
