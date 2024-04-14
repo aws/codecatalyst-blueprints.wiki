@@ -327,7 +327,7 @@ The following TypeScript types are supported in the front-end wizard.
 - **Requires** - Option to be of type `MultiSelect`.
 - **Usage** - Generate a multiselect input. 
 - **Supported types**: `string`, `number`, `SourceRepository`, `BlueprintInstantiation`
-- **Example** - `multiselect: MultiSelect['A' | 'B' | 'C' | 'D' | 'E']>`
+- **Example** - `multiselect: MultiSelect<['A' | 'B' | 'C' | 'D' | 'E']>`
 
 ```
 {
