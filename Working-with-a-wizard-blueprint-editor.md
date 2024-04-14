@@ -331,7 +331,7 @@ The following TypeScript types are supported in the front-end wizard.
 
 ```
 {
-  multiselect: MultiSelect['A' | 'B' | 'C' | 'D' | 'E']>;
+  multiselect: MultiSelect<['A' | 'B' | 'C' | 'D' | 'E']>;
   ...
 }
 ```
