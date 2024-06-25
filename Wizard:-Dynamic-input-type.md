@@ -231,7 +231,7 @@ import {
 ...
 
   // dynamically renders a number in the place where 'optionsIdentifier' was set in the original options type.
-  new OptionsSchema(this, 'optionsIdentifier', [
+  new OptionsSchema<KVSchema>(this, 'optionsIdentifier', [
     {
             "key": "SchedulerFrequency",
             "value": 5,
