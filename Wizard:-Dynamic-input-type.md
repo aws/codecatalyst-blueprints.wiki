@@ -209,6 +209,8 @@ Example Defaults:
 }
 ```
 
+## Dynamically creating wizard elements
+
 This same schema can be used to dynamically re-render the wizard during synthesis. This is helpful for asking follow on questions of the user when needed.
 ```
 //blueprint.ts
