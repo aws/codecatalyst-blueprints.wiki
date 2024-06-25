@@ -208,3 +208,36 @@ Example Defaults:
     ]
 }
 ```
+
+This same schema can be used to dynamically re-render the wizard during synthesis. This is helpful for asking follow on questions of the user when needed.
+```
+//blueprint.ts
+
+export interface Options extends ParentOptions {
+...
+ dynamicOptions: OptionsSchemaDefinition<'optionsIdentifier', KVSchema>;
+}
+```
+
+And then they can be set during synth time by using an options component
+```
+import {
+  OptionsSchemaDefinition,
+  OptionsSchema,
+} from '@amazon-codecatalyst/blueprints.blueprint';
+
+...
+
+  // dynamically renders a number in the place where 'optionsIdentifier' was set in the original options type.
+  new OptionsSchema(this, 'optionsIdentifier', [
+    {
+            "key": "SchedulerFrequency",
+            "value": 5,
+            "displayType": "number",
+            "displayName": "Scheduler Frequency",
+            "description": "Scheduler running frequency in minutes."
+    }
+   ]);
+```
+
+Make sure your identifiers line up! under the hood, synthesis writes a file to `options/${optionsIdentifier}` and the wizard holds off on rendering anything in `${optionsIdentifier}` until that file shows up. This allows you to control wizard rendering from the blueprint itself and enables conditionals, for loops, etc
