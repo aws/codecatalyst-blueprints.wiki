@@ -1,12 +1,14 @@
 ## DynamicKVInput
 
+You can generate wizard inputs with the DynamicKVInput and dynamically create front-end wizard elements for your custom blueprint.
 
+## Generating front-end wizard inputs
 The DynamicKVInput type can be used to generate wizard inputs using the blueprint defaults.
 
-For the most up to date schema, see [DynamicKVInput definition](https://github.com/aws/codecatalyst-blueprints/blob/main/packages/blueprints/blueprint/src/ui-selectors/dynamic-kv-input.ts).
+The DynamicKVInput type can be used to generate front-end wizard inputs using your custom bluerpint's defaults. To view the most up-to-date schema, see the [DynamicKVInput definition](https://github.com/aws/codecatalyst-blueprints/blob/main/packages/blueprints/blueprint/src/ui-selectors/dynamic-kv-input.ts).
 
 
-Example Options:
+The following example shows how you can use `Options` to shape an object:
 
 ```
 import { DynamicKVInput } from '@amazon-codecatalyst/blueprints.blueprint';
@@ -211,7 +213,7 @@ Example Defaults:
 
 ## Dynamically creating wizard elements
 
-This same schema can be used to dynamically re-render the wizard during synthesis. This is helpful for asking follow on questions of the user when needed.
+The same schema as creating wizard inputs can be used to dynamically rerender a wizard during synthesis. That can be used to address follow-up questions by a user when necessary.
 ```
 //blueprint.ts
 
@@ -221,7 +223,7 @@ export interface Options extends ParentOptions {
 }
 ```
 
-And then they can be set during synth time by using an options component
+The wizard can then be set during synthesis period by using an Options component.
 ```
 import {
   OptionsSchemaDefinition,
@@ -242,4 +244,4 @@ import {
    ]);
 ```
 
-Make sure your identifiers line up! under the hood, synthesis writes a file to `options/${optionsIdentifier}` and the wizard holds off on rendering anything in `${optionsIdentifier}` until that file shows up. This allows you to control wizard rendering from the blueprint itself and enables conditionals, for loops, etc
+**Note**: Ensure your identifiers line up under the hood. Synthesis writes a file to `options/${optionsIdentifier}` and the wizard holds off on rendering anything in `${optionsIdentifier}` until that file shows up. This allows you to control wizard rendering from the custom blueprint itself and enables conditionals, for loops, and other concepts.
