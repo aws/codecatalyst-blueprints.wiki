@@ -170,7 +170,7 @@ forceDeafultExample: any;
 ```
 
 ## @requires blueprintName
-- **Requires** - Annotates the Options interface
+- **Requires** - Annotates the Options interface.
 - **Usage** - Warns user to apply specified `blueprintName` to project as a requirement for the current blueprint.
 - **Example** - `@requires '@amazon-codecatalyst/blueprints.blueprint-builder'`
 
@@ -183,8 +183,8 @@ export interface Options extends ParentOptions {
 ```
 
 ## @filter regex
-- **Requires** - Annotates the Selector or MultiSelect interface
-- **Usage** - Filters dropdown in wizard to options matching the specified regex
+- **Requires** - Annotates the `Selector` or `MultiSelect` interface.
+- **Usage** - Filters dropdown in wizard to options matching the specified regex.
 - **Example** - `@filter /blueprintPackageName/`
 ```
  /**
