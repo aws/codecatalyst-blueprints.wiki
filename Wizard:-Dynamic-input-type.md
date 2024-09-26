@@ -1,5 +1,3 @@
-## DynamicKVInput
-
 You can generate wizard inputs with the DynamicKVInput and dynamically create front-end wizard elements for your custom blueprint.
 
 ## Generating front-end wizard inputs
