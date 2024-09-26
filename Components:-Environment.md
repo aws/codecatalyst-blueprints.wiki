@@ -36,7 +36,7 @@ The UI component will then prompt the user for various fields and as they fill i
 
 Specifying an array of type `EnvironmentDefinition` will generate a list of Environments in the wizard UI.
 
-Example:
+The following example shows the defaults for an environment list:
 ```
 export interface Options extends ParentOptions {
     ...
