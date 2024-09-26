@@ -70,13 +70,14 @@ environment: EnvironmentDefinition<{
 - **Requires** - Option to be a string.
 - **Usage** - Perform input validation on the option by using the given regex expression and displays `@validationMessage`.
 - **Example** - `@validationRegex /^[a-zA-Z0-9_]+$/`
-- **Recommended** - Use with `@validationMessage`. Validation message is empty by default.
+- **Recommendation** - Use with `@validationMessage`. Validation message is empty by default.
 
 ## @validationMessage _string_
 
 - **Requires** - `@validationRegex` or other errors to review usage.
 - **Usage** - Display validation message on `@validation*` failure.
 - **Example** - `@validationMessage Must contain only upper and lowercase letters, numbers, and underscores`.
+- **Recommendation** - Use with `@validationMessage`. Validation message is empty by default.
 
 ## @collapsed _boolean (optional)_
 
